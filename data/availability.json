@@ -6012,7 +6012,7 @@
       "verifiedPayment": true
     },
     "2126721819173768597": {
-      "at": "2026-11-28T19:02:54.389Z",
+      "at": "2026-11-29T14:01:48.129Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": false,
@@ -6021,9 +6021,8 @@
       "hires": 0,
       "invites": 0,
       "offers": 0,
-      "proposals": "15 to 20",
       "location": "Germany",
-      "verifiedPayment": true
+      "slots": 1
     },
     "2126689389136991101": {
       "at": "2026-11-28T19:03:52.608Z",
@@ -6234,6 +6233,122 @@
     "2126939521120415688": {
       "at": "2026-11-29T08:03:39.303Z",
       "error": "UPSTREAM"
+    },
+    "2126983287047769493": {
+      "at": "2026-11-29T13:59:20.794Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 8,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "Fewer than 5",
+      "location": "India"
+    },
+    "2126984403160669338": {
+      "at": "2026-11-29T13:59:51.989Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 14,
+      "interviews": 1,
+      "hires": 0,
+      "invites": 8,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "location": "Canada",
+      "verifiedPayment": true
+    },
+    "2126953773857119456": {
+      "at": "2026-11-29T14:00:07.312Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 22,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "location": "United States",
+      "verifiedPayment": true,
+      "slots": 1
+    },
+    "2126994391873564616": {
+      "at": "2026-11-29T14:00:35.352Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 10,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "50+",
+      "location": "Australia",
+      "verifiedPayment": true,
+      "slots": 1
+    },
+    "2126964514041560493": {
+      "at": "2026-11-29T14:00:50.286Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 22,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "15 to 20",
+      "location": "United Arab Emirates",
+      "verifiedPayment": true,
+      "slots": 1
+    },
+    "2127028893529341357": {
+      "at": "2026-11-29T14:01:04.669Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 15,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "Fewer than 5",
+      "location": "Italy",
+      "verifiedPayment": true,
+      "slots": 1
+    },
+    "2126969500106497178": {
+      "at": "2026-11-29T14:01:19.171Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 13,
+      "interviews": 1,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "location": "AUS",
+      "verifiedPayment": true
+    },
+    "2127029155249716653": {
+      "at": "2026-11-29T14:01:33.636Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 15,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "Fewer than 5",
+      "location": "Italy",
+      "verifiedPayment": true,
+      "slots": 1
     }
   },
   "latestManualPublicationWindowCheck": {
