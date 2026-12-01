@@ -1,13 +1,14 @@
 "use strict";
 const $ = (s) => document.querySelector(s);
-const labels = {video:"Видео", image:"Изображения", mixed:"Видео и фото", strategy:"Стратегия и обучение"};
+const labels = {video:"Видео", image:"Изображения", mixed:"Видео и фото", strategy:"Стратегия и обучение", document:"Документы"};
 const aiLabels = {generation:"AI-генерация", partial:"AI частично", none:"Без AI", unset:"AI не размечен"};
 const statuses = {applied:"Отклик отправлен", closed:"Заказ закрыт", reserve:"В резерве", skip:"Низкий приоритет"};
 const icons = {
   video:'<rect x="2" y="4" width="15" height="16" rx="2"/><path d="m17 10 5-3v10l-5-3z"/>',
   image:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 5-5 4 4 3-4 6 6"/>',
   mixed:'<rect x="3" y="5" width="16" height="15" rx="2"/><path d="m9 9 5 3-5 3zM7 2h14"/>',
-  strategy:'<path d="M3 7h9l3 3h6v9H3zM7 3h9l3 4"/>'
+  strategy:'<path d="M3 7h9l3 3h6v9H3zM7 3h9l3 4"/>',
+  document:'<path d="M5 3h9l5 5v13H5zM14 3v5h5M8 12h8M8 16h8"/>'
 };
 let projects = [], kind = "all", ai = "all", loaded = false, warning = false, fetching = false, lastFocus = null;
 let reviewUntil = 0;
@@ -40,7 +41,7 @@ function score(p) {
   const el = elem("span","score");
   if (Number.isFinite(p.score)) {
     el.append(elem("b","",p.score+" / 100"));
-    el.title = "Соответствие по шести критериям подборки";
+    el.title = p.kind === "document" ? "Соответствие по пяти критериям поиска документов" : "Соответствие по шести критериям подборки";
     el.setAttribute("aria-label","Оценка соответствия "+p.score+" из 100");
   }
   return el;
@@ -235,7 +236,7 @@ async function refresh() {
   } finally {fetching=false;}
 }
 function selectKind(value) {
-  kind = ["video", "image", "strategy"].includes(value) ? value : "all";
+  kind = ["video", "image", "strategy", "document"].includes(value) ? value : "all";
   for(const tab of document.querySelectorAll("button[data-kind]")) {
     tab.setAttribute("aria-pressed", String(tab.dataset.kind === kind));
   }

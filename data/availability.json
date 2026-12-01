@@ -6970,6 +6970,21 @@
         "min_job_success_score": 0,
         "rising_talent": false
       }
+    },
+    "2127684835604438170": {
+      "at": "2026-12-01T12:24:41.076Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 16,
+      "hires": 0,
+      "interviews": 4,
+      "offers": 0,
+      "invites": 6,
+      "slots": 1,
+      "proposals": "20 to 50",
+      "location": "Pakistan",
+      "verifiedPayment": true
     }
   },
   "latestManualPublicationWindowCheck": {

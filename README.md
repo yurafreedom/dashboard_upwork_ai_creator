@@ -47,3 +47,7 @@ python3 -m http.server 47322 --bind 127.0.0.1 --directory dist
 ```
 
 Открыть `http://127.0.0.1:47322/`. Исходный локальный вариант с динамическим чтением архива: `python3 site/server.py --open`.
+
+## Документы и автоматизация
+
+Дополнительный поиск по PDF/Excel, финансовым выгрузкам и OCR настроен отдельно от AI-визуала. Критерии: [document_search_brief.md](document_search_brief.md); порядок запуска: [document_automation_prompt.md](document_automation_prompt.md). На сайте отдельная [вкладка «Документы»](https://yurafreedom.github.io/dashboard_upwork_ai_creator/?type=document). Все находки входят в общий постоянный архив; исключённые из рекомендаций помечаются отдельно.
