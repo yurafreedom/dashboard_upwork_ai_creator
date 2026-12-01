@@ -6814,7 +6814,7 @@
       "invites": 0,
       "offers": 0,
       "slots": 1,
-      "proposals": "Fewer than 5",
+      "proposals": "5 to 10",
       "location": "United States",
       "verifiedPayment": true,
       "preferredLocations": {
@@ -6833,7 +6833,8 @@
         "min_hours_worked": 0,
         "min_job_success_score": 0,
         "rising_talent": false
-      }
+      },
+      "proposalsCheckedAt": "2026-12-01T23:16:25.123+00:00"
     },
     "2127517089851645152": {
       "at": "2026-12-01T08:06:17.236Z",
@@ -6999,8 +7000,8 @@
       "offers": 0,
       "location": "United Kingdom",
       "slots": 1,
-      "proposals": "20 to 50",
-      "proposalsCheckedAt": "2026-12-01T14:04:46.511Z",
+      "proposals": "50+",
+      "proposalsCheckedAt": "2026-12-01T23:16:25.123+00:00",
       "verifiedPayment": true
     },
     "2127723309974693766": {
@@ -7009,15 +7010,16 @@
       "applied": false,
       "canApply": true,
       "cost": 22,
-      "interviews": 0,
+      "interviews": 1,
       "hires": 0,
       "invites": 0,
       "offers": 0,
       "location": "United Kingdom",
       "slots": 1,
       "proposals": "50+",
-      "proposalsCheckedAt": "2026-12-01T14:05:01.566Z",
-      "verifiedPayment": true
+      "proposalsCheckedAt": "2026-12-01T23:17:31.068+00:00",
+      "verifiedPayment": true,
+      "activityCheckedAt": "2026-12-01T23:17:31.068+00:00"
     },
     "2127721377899224218": {
       "at": "2026-12-01T14:05:40.564Z",
@@ -7031,8 +7033,8 @@
       "offers": 0,
       "location": "Poland",
       "slots": 1,
-      "proposals": "10 to 15",
-      "proposalsCheckedAt": "2026-12-01T14:04:46.511Z",
+      "proposals": "15 to 20",
+      "proposalsCheckedAt": "2026-12-01T23:16:25.123+00:00",
       "verifiedPayment": null
     },
     "2127750191375064288": {
@@ -7113,6 +7115,60 @@
       "proposals": "20 to 50",
       "proposalsCheckedAt": "2026-12-01T14:05:01.566Z",
       "verifiedPayment": true
+    },
+    "2127888139601841414": {
+      "at": "2026-12-01T23:18:22.822+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 11,
+      "interviews": 4,
+      "invites": 6,
+      "hires": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-01T23:16:38.309+00:00",
+      "verifiedPayment": true,
+      "location": "USA"
+    },
+    "2127836589514261138": {
+      "at": "2026-12-01T23:19:28.456+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 20,
+      "interviews": 1,
+      "invites": 1,
+      "hires": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-01T23:16:51.362+00:00",
+      "verifiedPayment": true,
+      "location": "United Kingdom"
+    },
+    "2127795878342940279": {
+      "at": "2026-12-01T23:19:41.507+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 15,
+      "interviews": 0,
+      "invites": 0,
+      "hires": 0,
+      "offers": 0,
+      "proposals": "15 to 20",
+      "proposalsCheckedAt": "2026-12-01T23:16:25.123+00:00",
+      "verifiedPayment": true,
+      "location": "Spain"
+    },
+    "2127757016118001069": {
+      "proposals": "5 to 10",
+      "proposalsCheckedAt": "2026-12-01T23:17:31.068+00:00",
+      "interviews": 0,
+      "invites": 0,
+      "hires": 0,
+      "offers": 0,
+      "activityCheckedAt": "2026-12-01T23:17:31.068+00:00"
     }
   },
   "latestManualPublicationWindowCheck": {
