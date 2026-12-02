@@ -38201,21 +38201,23 @@
       "question": "За какой период и сколько транзакций нужно сверить, нужен ли разовый импорт с проверками или постоянное ведение бухгалтерии; согласен ли клиент на fixed-price?",
       "published": "2026-11-30T20:46:38.937+02:00",
       "createdAt": "2026-11-30T18:46:05.021Z",
-      "activity": "50+ откликов. Интервью, наймы и offers в поисковой выдаче не возвращены.",
-      "status": "skip",
+      "activity": "Проверено get 02.12.2026 11:10 Киев: наш отклик уже подан (applied=true), can_apply=false; объявление ACTIVE, 1 найм, 0 offers, 24 интервью и 30 приглашений. В поиске 50+ откликов. Кто нанят, не установлено.",
+      "status": "applied",
       "aiRole": "none",
       "aiNote": "Клиент просит сверку QuickBooks; AI и автоматизация в тексте не упомянуты.",
       "reviewLevel": "Только поисковая выжимка, полное ТЗ не проверено; оценка не выставлена.",
       "originalDescription": {
         "text": "Three small business Quickbooks files that need to be updated and bank statement reconciled.",
         "quality": "full",
-        "retrievedAt": "2026-12-01T12:23:32.135000+00:00",
-        "source": "Upwork · search",
+        "retrievedAt": "2026-12-02T09:10:23.099000+00:00",
+        "source": "Upwork · get",
         "language": "en"
       },
       "checked": "2026-12-01T12:22:03+00:00",
       "firstSeen": "2026-12-01T12:22:03+00:00",
-      "sourceReport": "live_20261201T122203Z.md"
+      "sourceReport": "live_20261201T122203Z.md",
+      "cost": 26,
+      "statusChecked": "2026-12-02T09:08:33+00:00"
     },
     {
       "id": "2127757016118001069",

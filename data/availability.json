@@ -7439,6 +7439,23 @@
       "activityCheckedAt": "2026-12-02T08:00:56.953Z",
       "verifiedPayment": true,
       "verifiedPaymentCheckedAt": "2026-12-02T08:00:56.953Z"
+    },
+    "2127474259091312021": {
+      "at": "2026-12-02T09:10:23.099Z",
+      "state": "ACTIVE",
+      "applied": true,
+      "canApply": false,
+      "cost": 26,
+      "interviews": 24,
+      "hires": 1,
+      "invites": 30,
+      "offers": 0,
+      "proposals": "50+",
+      "proposalsCheckedAt": "2026-12-02T09:09:03.222Z",
+      "location": "United States",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-02T09:09:03.222Z",
+      "slots": 1
     }
   },
   "latestManualPublicationWindowCheck": {
