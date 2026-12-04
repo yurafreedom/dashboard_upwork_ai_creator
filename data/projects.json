@@ -38156,8 +38156,8 @@
       "question": "Можно ли выделить только письменный аудит OCR одного типа документов и согласовать отдельный fixed-price этап без GPS и телематики?",
       "published": "2026-12-01T10:42:56.072+02:00",
       "createdAt": "2026-12-01T08:42:50.450Z",
-      "activity": "20–50 откликов; 4 интервью, 6 приглашений, 0 наймов и 0 offers; applied=false по get от 01.12.2026 14:24 Киев.",
-      "cost": 16,
+      "activity": "Подтверждён новый найм: 1 вместо 0; 4 интервью, 6 приглашений, 0 offers. ACTIVE, applied=false, can_apply=true; прежняя недоступность подачи больше не актуальна. 18 Connects. Детали 04.12.2026 11:11 Киев; диапазон 20–50 откликов из поиска 11:07. Клиент: $617.44, 8 контрактов, 7 объявлений с наймом, hire rate 64%, 5/5 по 6 отзывам. Заказ остаётся исключённым.",
+      "cost": 18,
       "status": "skip",
       "score": 47,
       "scoreBreakdown": {
@@ -38180,7 +38180,8 @@
       },
       "checked": "2026-12-01T12:22:03+00:00",
       "firstSeen": "2026-12-01T12:22:03+00:00",
-      "sourceReport": "live_20261201T122203Z.md"
+      "sourceReport": "live_20261201T122203Z.md",
+      "statusChecked": "2026-12-04T09:07:13+00:00"
     },
     {
       "id": "2127474259091312021",
@@ -46784,9 +46785,50 @@
       "checked": "2026-12-04T08:02:27+00:00",
       "firstSeen": "2026-12-04T08:02:27+00:00",
       "sourceReport": "live_20261204T080227Z.md"
+    },
+    {
+      "id": "2128703722980864599",
+      "url": "https://www.upwork.com/jobs/~022128703722980864599?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Senior Full-Stack Engineer (Document AI & OCR)",
+      "title": "Финансовые PDF → MBRS/XBRL: поддержка Document AI",
+      "kind": "document",
+      "niche": "documents",
+      "direction": "B",
+      "payment": "hourly",
+      "budget": "$15–30/ч · общий бюджет не подтверждён; 3–6 месяцев, part-time по поиску",
+      "country": "Malaysia",
+      "client": "Zakimbi — сервис подготовки отчётности для малайзийских компаний",
+      "about": "Из аудированной финансовой отчётности сервис готовит MBRS/XBRL для подачи в SSM. Нужен full-stack инженер в помощь действующему разработчику.",
+      "description": "Только поисковая выжимка, полное ТЗ не проверено. В search получен полный текст клиента: развивать Laravel/React-приложение и Python-конвейер финансовых PDF; устранять ошибки Docling/Ollama и Gemini fallback, проверять MBRS/XBRL и добавлять регрессионные тесты.",
+      "tasks": [
+        "Развивать клиентские и административные функции Laravel/PHP, React/TypeScript/Inertia, API, PostgreSQL и фоновые задания.",
+        "Поддерживать Python-извлечение финансовых показателей и генерацию/валидацию MBRS/XBRL.",
+        "Диагностировать ошибки OCR и ответов моделей в Mac mini reader; проверять образцы и регрессии.",
+        "Исправлять приложение и reader совместно с AWS-инженером; инфраструктура и deployment закреплены за AWS-инженером."
+      ],
+      "risk": "Исключён из рекомендаций: клиент требует учитывать время и работу; fixed-price не подтверждён. Диапазон $15–30/ч целиком ниже порога B $35/ч, срок 3–6 месяцев. Уже 50+ откликов. Условия подачи, Connects, preferred qualifications и lifetime hire rate через get не проверены.",
+      "question": "Возможен ли отдельный фиксированный этап по одному типу финансовых PDF с согласованными проверками вместо постоянной почасовой роли?",
+      "history": "Оплата подтверждена в поиске; $783,981.05 потрачено; 4.72/5 по 242 отзывам; 280 опубликованных заказов — не число наймов.",
+      "activity": "По search 04.12.2026 11:07 Киев: 50+ откликов; 0 интервью, 0 приглашений, 0 наймов, 0 offers. Applied и доступность подачи не проверены.",
+      "published": "04.12.2026 06:11",
+      "createdAt": "2026-12-04T04:11:31.908Z",
+      "status": "skip",
+      "reviewLevel": "search",
+      "aiRole": "partial",
+      "aiNote": "AI/OCR извлекают данные из документов внутри программного продукта; визуальная генерация не требуется.",
+      "originalDescription": {
+        "text": "Zakimbi helps Malaysian companies turn audited financial statements into MBRS/XBRL files for submission to SSM. We’re looking for a full-stack engineer to build features and improve document extraction alongside our existing developer. This is an ongoing engagement beyond launch. You’ll track your time and work.\n\nWhat you’ll do\n• Build and maintain customer and admin features in Laravel/PHP and React/TypeScript with Inertia, including APIs, PostgreSQL and background jobs.\n• Maintain the Python pipeline that reads audit PDFs, maps financial data, and generates and validates MBRS/XBRL files.\n• Own the Mac mini reader software (Docling and Ollama) and the Gemini fallback logic. Diagnose OCR and model-output errors, test extraction quality against sample documents, and add regression tests.\n• Work with the AWS engineer to ship changes and investigate production issues. You own application and reader fixes; the AWS engineer owns infrastructure and deployment operations.\n\nRequired experience\n• Shipping and maintaining full-stack features with Laravel/PHP and React/TypeScript, plus hands-on Python and SQL.\n• Integrating and troubleshooting both AI models and OCR in a document-processing pipeline. You should be able to explain how you measured extraction quality and investigated bad reads. Our exact tools are not required.\n\nNice to have\n• Experience with XBRL, MBRS, SSM filings or financial software. We can teach the filing domain.",
+        "quality": "full",
+        "retrievedAt": "2026-12-04T09:07:14.229000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-04T09:07:13+00:00",
+      "firstSeen": "2026-12-04T09:07:13+00:00",
+      "sourceReport": "live_20261204T090713Z.md"
     }
   ],
-  "updated": "2026-12-04T08:02:27+00:00",
+  "updated": "2026-12-04T09:07:13+00:00",
   "incomplete": 0,
   "retention": "persistent",
   "restored": {

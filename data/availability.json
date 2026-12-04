@@ -6024,7 +6024,7 @@
       "verifiedPayment": true
     },
     "2126721819173768597": {
-      "at": "2026-12-03T19:01:23.654Z",
+      "at": "2026-12-04T09:12:26.775Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
@@ -6039,7 +6039,7 @@
       "verifiedPayment": true,
       "proposalsCheckedAt": "2026-11-29T19:05:47.319Z",
       "verifiedPaymentCheckedAt": "2026-12-01T08:10:19.332Z",
-      "activityCheckedAt": "2026-12-03T19:01:23.654Z",
+      "activityCheckedAt": "2026-12-04T09:12:26.775Z",
       "balance": 22,
       "preferredQualifications": {
         "contractor_type": "All freelancers",
@@ -7020,19 +7020,22 @@
       }
     },
     "2127684835604438170": {
-      "at": "2026-12-01T12:24:41.076Z",
+      "at": "2026-12-04T09:11:56.320Z",
       "state": "ACTIVE",
       "applied": false,
-      "canApply": false,
-      "cost": 16,
-      "hires": 0,
+      "canApply": true,
+      "cost": 18,
+      "hires": 1,
       "interviews": 4,
       "offers": 0,
       "invites": 6,
       "slots": 1,
       "proposals": "20 to 50",
       "location": "Pakistan",
-      "verifiedPayment": true
+      "verifiedPayment": true,
+      "activityCheckedAt": "2026-12-04T09:11:56.320Z",
+      "proposalsCheckedAt": "2026-12-04T09:07:14.229Z",
+      "verifiedPaymentCheckedAt": "2026-12-04T09:07:14.229Z"
     },
     "2127727207090830712": {
       "at": "2026-12-01T14:06:34.117Z",
