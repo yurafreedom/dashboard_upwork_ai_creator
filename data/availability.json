@@ -6024,10 +6024,10 @@
       "verifiedPayment": true
     },
     "2126721819173768597": {
-      "at": "2026-12-04T19:03:59.062Z",
+      "at": "2026-12-05T09:02:43.119Z",
       "state": "ACTIVE",
       "applied": false,
-      "canApply": false,
+      "canApply": true,
       "cost": 15,
       "interviews": 6,
       "hires": 0,
@@ -6039,8 +6039,8 @@
       "verifiedPayment": true,
       "proposalsCheckedAt": "2026-11-29T19:05:47.319Z",
       "verifiedPaymentCheckedAt": "2026-12-01T08:10:19.332Z",
-      "activityCheckedAt": "2026-12-04T19:03:59.062Z",
-      "balance": 11,
+      "activityCheckedAt": "2026-12-05T09:02:43.119Z",
+      "balance": 23,
       "preferredQualifications": {
         "contractor_type": "All freelancers",
         "english_proficiency": "Any",
@@ -10417,6 +10417,34 @@
       "verifiedPayment": true,
       "verifiedPaymentCheckedAt": "2026-12-05T07:57:52.127Z",
       "location": "США"
+    },
+    "2128469864706718450": {
+      "at": "2026-12-05T09:02:12.721Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 26,
+      "balance": 23,
+      "interviews": 0,
+      "hires": 0,
+      "offers": 0,
+      "invites": 0,
+      "activityCheckedAt": "2026-12-05T09:02:12.721Z",
+      "location": "United States",
+      "slots": 1,
+      "preferredQualifications": {
+        "contractor_type": "All freelancers",
+        "english_proficiency": "Any",
+        "has_portfolio": false,
+        "min_earnings": "Any",
+        "min_hours_worked": 0,
+        "min_job_success_score": 0,
+        "rising_talent": false
+      },
+      "proposals": "50+",
+      "proposalsCheckedAt": "2026-12-05T09:01:31.157Z",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-05T09:01:31.157Z"
     }
   },
   "latestManualPublicationWindowCheck": {
