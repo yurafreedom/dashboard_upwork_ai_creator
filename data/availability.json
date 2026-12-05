@@ -10713,6 +10713,41 @@
       "offers": 1,
       "invites": 0,
       "activityCheckedAt": "2026-12-05T14:07:58.987Z"
+    },
+    "2129210085997769303": {
+      "at": "2026-12-05T16:07:40.944Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 11,
+      "balance": 23,
+      "interviews": 0,
+      "hires": 0,
+      "offers": 0,
+      "invites": 0,
+      "activityCheckedAt": "2026-12-05T16:07:40.944Z",
+      "location": "United States",
+      "slots": 1,
+      "preferredQualifications": {
+        "english_proficiency": "Any",
+        "has_portfolio": false,
+        "min_hours_worked": 0,
+        "min_job_success_score": 0,
+        "rising_talent": false
+      },
+      "preferredLocations": {
+        "countries": [
+          "Argentina",
+          "Poland",
+          "Pakistan",
+          "Philippines"
+        ],
+        "location_required": false
+      },
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-05T16:07:13.198Z",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-05T16:07:13.198Z"
     }
   },
   "latestManualPublicationWindowCheck": {

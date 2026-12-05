@@ -50015,9 +50015,60 @@
       "checked": "2026-12-05T14:06:47+00:00",
       "firstSeen": "2026-12-05T14:06:47+00:00",
       "sourceReport": "live_20261205T140647Z.md"
+    },
+    {
+      "id": "2129210085997769303",
+      "url": "https://www.upwork.com/jobs/~022129210085997769303?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Bookkeeper for Tax Filing",
+      "title": "Квартальный и годовой P&L для налоговой проверки",
+      "kind": "document",
+      "niche": "documents",
+      "direction": "A",
+      "payment": "fixed",
+      "budget": "$150 fixed; оплачиваемый период и объём записей не определены, в тексте ongoing",
+      "country": "United States",
+      "client": "Заказчик квартальных и годовых финансовых отчётов",
+      "about": "Нужны отчёты о прибылях и убытках для последующей налоговой проверки; клиент ищет бухгалтера для постоянного сотрудничества.",
+      "description": "Организовать финансовые записи, свести доходы и расходы, подготовить квартальные и годовые P&L. Количество компаний, периодов, транзакций, формат исходных файлов и шаблон отчёта не названы. В тексте ongoing, в поиске менее месяца — границы этапа требуют уточнения.",
+      "tasks": [
+        "Организовать предоставленные финансовые записи.",
+        "Свести доходы и расходы с проверкой итогов и дублей.",
+        "Подготовить понятные квартальные и годовые P&L для налоговой проверки."
+      ],
+      "history": "Оплата подтверждена search. Get: 0 постов с наймами, 0 отзывов, 0 оплаченных часов, 1 открытый заказ. Общие траты, число контрактов, число опубликованных постов и hire rate не возвращены; отсутствие отзывов не является рейтингом 0/5.",
+      "activity": "Search 05.12.2026 18:07 Киев: 20–50 откликов. Get 18:07: ACTIVE, applied=false, can_apply=true; 0 интервью, 0 приглашений, 0 наймов, 0 offers. 11 Connects при балансе 23. English: Any.",
+      "risk": "Резерв 64/100, не рекомендация: близко к подтверждённому кейсу P&L, но нет объёма и оплачиваемого периода. За $150 по минимальному ориентиру $40/ч допустимо не более 3.75 часа; нельзя обещать постоянное ведение и годовой отчёт без входных данных. Клиент предпочитает Аргентину, Польшу, Пакистан или Филиппины, требование необязательное; Украина не в списке. Налоговые консультации и подача деклараций не входят в подтверждённый опыт.",
+      "question": "За какие периоды и сколько транзакций нужно обработать в первом этапе за $150, и можно ли ограничить его P&L по готовым экспортам в согласованном шаблоне, отдельно от постоянного ведения и налоговой подачи?",
+      "createdAt": "2026-12-05T13:43:38.395Z",
+      "published": "05.12.2026 15:43",
+      "publishedAt": "2026-12-05T13:43:40.357Z",
+      "reviewLevel": "get",
+      "status": "reserve",
+      "cost": 11,
+      "score": 64,
+      "scoreBreakdown": {
+        "fit": 32,
+        "budget": 10,
+        "client": 4,
+        "competition": 10,
+        "communication": 8
+      },
+      "scoreCriteria": "Документы: 35/20/20/15/10",
+      "aiRole": "none",
+      "aiNote": "Клиент просит организацию финансовых данных и P&L; AI и автоматизация не заявлены.",
+      "originalDescription": {
+        "text": "I need a bookkeeper to prepare quarterly and annual profit & loss statements to support tax filing preparation. The work includes organizing financial records, summarizing income and expenses, and delivering clear reports that are ready for tax review. This is a part-time, ongoing role for someone who can maintain accurate records and communicate clearly about financial results.",
+        "quality": "full",
+        "retrievedAt": "2026-12-05T16:07:40.944000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-05T16:06:02+00:00",
+      "firstSeen": "2026-12-05T16:06:02+00:00",
+      "sourceReport": "live_20261205T160602Z.md"
     }
   ],
-  "updated": "2026-12-05T14:06:47+00:00",
+  "updated": "2026-12-05T16:06:02+00:00",
   "incomplete": 0,
   "retention": "persistent",
   "restored": {
