@@ -6035,7 +6035,7 @@
       "verifiedPayment": true
     },
     "2126721819173768597": {
-      "at": "2026-12-06T19:07:04.361Z",
+      "at": "2026-12-08T16:03:56.939Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
@@ -8645,20 +8645,20 @@
       "verifiedPaymentCheckedAt": "2026-12-03T08:32:01.513+00:00"
     },
     "2128462869530347574": {
-      "at": "2026-12-03T16:25:51.349Z",
+      "at": "2026-12-08T16:03:26.305Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
-      "cost": 13,
+      "cost": 14,
       "interviews": 0,
-      "hires": 0,
+      "hires": 1,
       "invites": 0,
       "offers": 0,
       "proposals": "50+",
-      "proposalsCheckedAt": "2026-12-03T16:18:26.894Z",
+      "proposalsCheckedAt": "2026-12-08T16:02:37.985Z",
       "location": "United States",
       "verifiedPayment": true,
-      "verifiedPaymentCheckedAt": "2026-12-03T16:18:26.894Z",
+      "verifiedPaymentCheckedAt": "2026-12-08T16:02:37.985Z",
       "slots": 1
     },
     "2128426479820192498": {
@@ -10923,7 +10923,7 @@
       "verifiedPaymentCheckedAt": "2026-12-05T19:07:12.348Z"
     },
     "2129215367530658546": {
-      "at": "2026-12-06T19:07:18.939Z",
+      "at": "2026-12-08T16:04:24.969Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
