@@ -6035,7 +6035,7 @@
       "verifiedPayment": true
     },
     "2126721819173768597": {
-      "at": "2026-12-08T16:03:56.939Z",
+      "at": "2026-12-09T09:00:48.995Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
@@ -10923,7 +10923,7 @@
       "verifiedPaymentCheckedAt": "2026-12-05T19:07:12.348Z"
     },
     "2129215367530658546": {
-      "at": "2026-12-08T16:04:24.969Z",
+      "at": "2026-12-09T09:01:20.262Z",
       "state": "ACTIVE",
       "applied": false,
       "canApply": true,
@@ -14377,6 +14377,23 @@
       "location": "США",
       "verifiedPayment": true,
       "verifiedPaymentCheckedAt": "2026-12-09T08:05:26.167Z"
+    },
+    "2130285269265246476": {
+      "at": "2026-12-09T09:00:01.348Z",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": false,
+      "cost": 26,
+      "interviews": 2,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "50+",
+      "proposalsCheckedAt": "2026-12-09T08:59:10.957Z",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-09T08:59:10.957Z",
+      "location": "Pakistan",
+      "english": "Fluent"
     }
   },
   "latestManualPublicationWindowCheck": {

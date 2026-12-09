@@ -9370,5 +9370,17 @@
     "first_shown_at": "2026-12-09T08:04:27+00:00",
     "status": "reserve",
     "url": "https://www.upwork.com/jobs/~022130376805777109591?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt"
+  },
+  {
+    "job_id": "2130285269265246476",
+    "first_shown_at": "2026-12-09T08:58:28+00:00",
+    "status": "skip",
+    "url": "https://www.upwork.com/jobs/~022130285269265246476?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt"
+  },
+  {
+    "job_id": "2130323530332374208",
+    "first_shown_at": "2026-12-09T08:58:28+00:00",
+    "status": "skip",
+    "url": "https://www.upwork.com/jobs/~022130323530332374208?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt"
   }
 ]
