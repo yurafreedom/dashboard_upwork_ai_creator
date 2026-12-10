@@ -38400,7 +38400,7 @@
       ],
       "risk": "Немає демо з фотореалістичним ростом дерева у безперервному проході камери. Ціна й кількість узгоджень переходів невідомі.",
       "question": "Чи є макрофото тканини, точна версія іконки і погоджений текст озвучення?",
-      "activity": "Заявок 20–50 · запрошено на інтерв’ю 11 · наймів 0 · запрошень 0 · оферів 0. Перевірено пошуком 02.12.2026 16:08 за Києвом.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 12, запрошень 0, наймів 0, оферів 0. Пошук 10.12.2026 16:07:17 за Києвом. Зміна — запрошено на інтерв’ю 11 → 12.",
       "published": "01.12.2026 15:03",
       "status": "reserve",
       "score": 59,
@@ -38416,7 +38416,7 @@
       "checked": "2026-12-01T14:03:46+00:00",
       "firstSeen": "2026-12-01T14:03:46+00:00",
       "sourceReport": "live_20261201T140346Z.md",
-      "statusChecked": "2026-12-02T14:08:14+00:00"
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2127733120138353888",
@@ -49161,7 +49161,7 @@
       "payment": "hourly",
       "country": "Вірменія",
       "history": "Оплату підтверджено, витрати $1,179.26, 5/5 (1 відгуків), публікацій 4.",
-      "activity": "Заявок 5–10 за пошуком 06.12.2026 21:03. Запрошено на інтерв’ю 1, надіслано запрошень 0, наймів 0, оферів 0 на 06.12.2026 21:03 за Києвом.",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 2, запрошень 0, наймів 3, оферів 0. Пошук 10.12.2026 16:07:17 за Києвом. Зміна — запрошено на інтерв’ю 1 → 2, найми 0 → 3.",
       "published": "04.12.2026 18:23",
       "status": "reserve",
       "originalDescription": {
@@ -49174,7 +49174,7 @@
       "checked": "2026-12-05T07:57:37+00:00",
       "firstSeen": "2026-12-05T07:57:37+00:00",
       "sourceReport": "live_20261205T075737Z.md",
-      "statusChecked": "2026-12-06T19:03:34+00:00"
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2128818263637342962",
@@ -54874,7 +54874,7 @@
       "risk": "Before the Gallery показує сталість героїні та тканини. Прикладу ходи серед натовпу з усіма аксесуарами немає. Суму та межі передачі матеріалів не названо.",
       "question": "Які вихідні файли та ліцензію на музику потрібно включити до фіксованої ціни?",
       "history": "контрактів 1, найм 25%, витрати $200.00, відгуків 0",
-      "activity": "Заявок 50+ за пошуком 08.12.2026 16:02. Запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 08.12.2026 16:02 за Києвом.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 0, запрошень 0, наймів 1, оферів 0. Пошук 10.12.2026 16:07:17 за Києвом. Зміна — найми 0 → 1.",
       "published": "08.12.2026 06:55",
       "status": "consider",
       "cost": 18,
@@ -54889,7 +54889,7 @@
       "checked": "2026-12-08T07:58:26+00:00",
       "firstSeen": "2026-12-08T07:58:26+00:00",
       "sourceReport": "live_20261208T075826Z.md",
-      "statusChecked": "2026-12-08T14:02:56+00:00"
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130154035151787666",
@@ -59005,7 +59005,7 @@
       "budget": "Hourly, ставку не опубліковано.",
       "country": "Португалія",
       "history": "Оплату верифіковано, опубліковано 4 вакансій, витрати $590.00, 5/5 (1 відг.).",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 1, наймів 0, запрошень 4, оферів 0. Перевірено 09.12.2026 15:57 за Києвом.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 3, запрошень 4, наймів 0, оферів 0. Пошук 10.12.2026 16:08:29 за Києвом. Зміна — заявки 20–50 → 50+, запрошено на інтерв’ю 1 → 3.",
       "status": "skip",
       "published": "09.12.2026 14:41",
       "reviewLevel": "search",
@@ -59018,7 +59018,8 @@
       },
       "checked": "2026-12-09T13:57:01+00:00",
       "firstSeen": "2026-12-09T13:57:01+00:00",
-      "sourceReport": "live_20261209T135701Z.md"
+      "sourceReport": "live_20261209T135701Z.md",
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130643944224846369",
@@ -59041,7 +59042,7 @@
       "budget": "Hourly, ставку й суму оплачуваного пілота не опубліковано.",
       "country": "Нігерія",
       "history": "Оплату верифіковано, контрактів 1, найм 100%, витрати $5.00, 5/5 (1 відг.).",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, наймів 0, запрошень 1, оферів 0. Перевірено 09.12.2026 15:59 за Києвом.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 1, запрошень 1, наймів 0, оферів 0. Пошук 10.12.2026 16:08:29 за Києвом. Зміна — запрошено на інтерв’ю 0 → 1.",
       "status": "consider",
       "published": "09.12.2026 14:41",
       "reviewLevel": "get",
@@ -59056,7 +59057,8 @@
       },
       "checked": "2026-12-09T13:57:01+00:00",
       "firstSeen": "2026-12-09T13:57:01+00:00",
-      "sourceReport": "live_20261209T135701Z.md"
+      "sourceReport": "live_20261209T135701Z.md",
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130638606842451774",
@@ -59118,7 +59120,7 @@
       "budget": "$15–35/год. Оплачуваний тест, суму не вказано.",
       "country": "Україна",
       "history": "Верифікацію оплати не вказано.",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, наймів 0, запрошень 0, оферів 0. Перевірено 09.12.2026 15:57 за Києвом.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Пошук 10.12.2026 16:08:29 за Києвом. Зміна — заявки 10–15 → 20–50.",
       "status": "skip",
       "published": "09.12.2026 13:27",
       "reviewLevel": "search",
@@ -59131,7 +59133,8 @@
       },
       "checked": "2026-12-09T13:57:01+00:00",
       "firstSeen": "2026-12-09T13:57:01+00:00",
-      "sourceReport": "live_20261209T135701Z.md"
+      "sourceReport": "live_20261209T135701Z.md",
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130621972073512762",
@@ -60089,7 +60092,7 @@
       ],
       "risk": "Клієнт просить 2–3 особисто створені кінематографічні рекламні ролики. Before the Gallery показує зрілу героїню та одяг; досвід готового CTV-споту з інтеграцією застосунку і доступність у ці дати не підтверджено.",
       "question": "Коли отримаємо доступ до застосунку, запис його екрану, фінальне посилання для QR та вимоги Roku?",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 3, запрошень 8, наймів 2, оферів 0. Пошук 10.12.2026 15:17 за Києвом. Зміна — запрошено на інтерв’ю 4 → 3, наймів 0 → 2.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 3, запрошень 8, наймів 2, оферів 0. Пошук 10.12.2026 16:07:46 за Києвом. Зміна — заявки 20–50 → 50+.",
       "published": "09.12.2026 18:55",
       "reviewLevel": "get",
       "status": "consider",
@@ -60105,7 +60108,7 @@
       "checked": "2026-12-09T18:58:28+00:00",
       "firstSeen": "2026-12-09T18:58:28+00:00",
       "sourceReport": "live_20261209T185828Z.md",
-      "statusChecked": "2026-12-10T13:17:14+00:00"
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130677589765095226",
@@ -61079,7 +61082,7 @@
       "budget": "Hourly, ставку не вказано.",
       "country": "Іспанія",
       "history": "Оплату верифіковано. Витрати $2,014,077.74. Оцінка 4,52/5 (324 відг.). Опублікованих замовлень 545.",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 2, запрошень 12, наймів 0, оферів 1. Перевірено 10.12.2026 15:17 за Києвом.",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 2, запрошень 12, наймів 1, оферів 2. Пошук 10.12.2026 16:08:15 за Києвом. Зміна — заявки 20–50 → 5–10, найми 0 → 1, офери 1 → 2.",
       "status": "skip",
       "published": "10.12.2026 14:16",
       "originalDescription": {
@@ -61091,7 +61094,8 @@
       },
       "checked": "2026-12-10T13:17:14+00:00",
       "firstSeen": "2026-12-10T13:17:14+00:00",
-      "sourceReport": "live_20261210T131714Z.md"
+      "sourceReport": "live_20261210T131714Z.md",
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2131000043693950722",
@@ -61289,7 +61293,7 @@
       "budget": "$5 000 fixed. Заявлено за проєкт, кількість роликів не вказано.",
       "country": "США",
       "history": "Оплату верифіковано. Контрактів 34, найм 100%. Витрати $28,638.78. Відгуків немає.",
-      "activity": "Заявок 50+, запрошено на інтерв’ю 30, запрошень 61, наймів 0, оферів 0. Перевірено 10.12.2026 15:18 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 32, запрошень 61, наймів 0, оферів 0. Пошук 10.12.2026 16:08:15 за Києвом. Зміна — запрошено на інтерв’ю 30 → 32.",
       "score": 86,
       "cost": 17,
       "status": "consider",
@@ -61303,7 +61307,8 @@
       },
       "checked": "2026-12-10T13:17:14+00:00",
       "firstSeen": "2026-12-10T13:17:14+00:00",
-      "sourceReport": "live_20261210T131714Z.md"
+      "sourceReport": "live_20261210T131714Z.md",
+      "statusChecked": "2026-12-10T14:07:16+00:00"
     },
     {
       "id": "2130976192616726745",
@@ -61946,9 +61951,446 @@
       "checked": "2026-12-10T13:19:17+00:00",
       "firstSeen": "2026-12-10T13:19:17+00:00",
       "sourceReport": "live_20261210T131917Z.md"
+    },
+    {
+      "id": "2131020480092547744",
+      "url": "https://www.upwork.com/jobs/~022131020480092547744?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Long term short form AI Video Creator",
+      "title": "Короткі AI-ролики для британських компаній",
+      "kind": "video",
+      "aiRole": "generation",
+      "client": "Замовник із Великої Британії",
+      "about": "Працює з британськими бізнесами та шукає постійного партнера для коротких відео.",
+      "description": "Створювати короткі AI-відео для бізнес-клієнтів замовника. Перший продукт, тип ролика і склад серії ще не описані.",
+      "tasks": [
+        "Створювати короткі AI-ролики для компаній у Великій Британії.",
+        "Обговорити формат довгострокової співпраці."
+      ],
+      "budget": "$50 fixed у полі вакансії. Який обсяг покриває сума, не вказано.",
+      "risk": "Невідомі хронометраж, кількість роликів, вихідні матеріали й правки. Ставка $50 має сенс лише після визначення першого результату.",
+      "question": "Який бізнес буде першим і що саме має покрити $50 — один ролик якої довжини та в якому форматі?",
+      "payment": "fixed",
+      "country": "Велика Британія",
+      "history": "Оплату верифіковано. Контрактів 38, найм 20%. Витрати $2,186.30. Оцінка 4.97/5 (12 відг.).",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Деталі 10.12.2026 16:08:57 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "10.12.2026 15:37",
+      "score": 67,
+      "cost": 8,
+      "originalDescription": {
+        "text": "I’m looking to work with a long term partner to create short form AI Videos for businesses in the uk that I work with. \n\nI want to work with some who I can build a long term relationship with.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:08:57.821000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130992343107480224",
+      "url": "https://www.upwork.com/jobs/~022130992343107480224?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Cinematic AI Short Film Creator (8-10 mins) - Giant Ape Story",
+      "title": "MARA — сюжетний AI-фільм про возз’єднання родини",
+      "kind": "video",
+      "aiRole": "generation",
+      "client": "Замовник сюжетного фільму з Індії",
+      "about": "Замовляє історію про велетенську мавпу, дитинча та людину, яка допомагає їм у Нью-Йорку.",
+      "description": "Сім сюжетних сцен, спочатку трейлер на 30–60 с, потім фільм на 8–10 хв менш ніж за місяць. Потрібні реалістичні рухи та емоційна послідовність.",
+      "tasks": [
+        "Зробити трейлер на 30–60 с першим етапом.",
+        "Зібрати сім сцен у фінальну версію на 8–10 хв без водяних знаків і передати виключні комерційні права."
+      ],
+      "budget": "$200 fixed у полі. В описі орієнтир близько $230 (≈₹20 000) за весь фільм разом із трейлером.",
+      "risk": "Окрему оплату трейлера не визначено. Бюджет має покрити сім сцен, повторюваних персонажів і повний монтаж. Прикладу сюжетної анімації тварин немає.",
+      "question": "Який бюджет виділено саме на трейлер і скільки планів увійде в кожен із двох етапів?",
+      "payment": "fixed",
+      "country": "Індія",
+      "history": "Статус верифікації оплати MCP не надав. Вакансій із наймом 0. Відгуків немає.",
+      "activity": "Заявок менше 5, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Деталі 10.12.2026 16:09:19 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "10.12.2026 13:46",
+      "score": 45,
+      "cost": 7,
+      "originalDescription": {
+        "text": "Looking for a skilled cinematic AI video creator to produce an 8–10 minute narrative short film titled \"MARA\" about a giant female ape rescuing her captured baby in New York City with the help of a human ally.\n\nProject Overview & Storyline (7 Scenes):\n1. Jungle Life: Mara and her baby living peacefully in a lush tropical jungle.\n2. Poaching & Capture: Poachers / tranquilizer helicopter attack; Mara is sedated and her baby is taken.\n3. Transport to NYC: The baby is brought into an urban/city facility in New York City.\n4. City Arrival & Chaos: Mara wakes, tracks her baby to NYC, and creates dramatic urban commotion while searching.\n5. Human Helper: A compassionate human helper intervenes and guides/teams up with Mara instead of fighting her.\n6. The Rescue: Working together, they infiltrate/break into the facility and rescue the baby ape.\n7. Return & Resolution: Safe escape and emotional reunion/return.\n\nStyle & Production Expectations:\n- Cinematic, realistic physical movement, dynamic camera angles, and emotional storytelling (avoiding cheap ad/commercial or dry documentary vibes).\n- Start with a 30–60 second trailer test first before producing the full 8–10 minute cut.\n- Full exclusive commercial rights upon completion.\n- Zero watermarks in final deliverables.\n\nBudget & Timeline:\n- Total target budget around $230 USD (~₹20,000 INR), ideally structured in milestones (starting with the 30–60s trailer test).\n- Looking for a reliable creator who can deliver smoothly within under a month.\n\nWhen applying, please share:\n1. Samples/links of your AI narrative/cinematic video work (especially animals, action, or emotional scenes).\n2. Which AI video and editing tools you use.\n3. Your milestone plan and quote for the 30–60s trailer test and full 8–10 minute film.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:09:19.260000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130961733456082332",
+      "url": "https://www.upwork.com/jobs/~022130961733456082332?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI Creator and Video Editor",
+      "title": "AI-відео для професійної аудиторії",
+      "kind": "video",
+      "aiRole": "generation",
+      "client": "Клієнт з Індії",
+      "about": "Шукає виконавця, який самостійно розроблятиме ідеї та доводитиме AI-матеріал до готового брендового відео.",
+      "description": "Розробляти концепції, генерувати матеріал і монтувати фінальні відео в стилі бренду для професійної аудиторії.",
+      "tasks": [
+        "Розробляти концепції й генерувати відеоконтент.",
+        "Монтувати фінальні версії відповідно до стилю бренду та погоджених строків."
+      ],
+      "budget": "Hourly, ставку не вказано. У полі навантаження — full-time.",
+      "risk": "Не зазначено індустрію, тривалість та обсяг першої партії. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Чи підходить один оплачуваний fixed-price ролик і який продукт, формат та хронометраж для нього потрібні?",
+      "payment": "hourly",
+      "country": "Індія",
+      "history": "Статус верифікації оплати MCP не надав. Контрактів 0, найм 0%. Відгуків немає.",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Деталі 10.12.2026 16:09:48 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "10.12.2026 11:45",
+      "score": 56,
+      "cost": 7,
+      "originalDescription": {
+        "text": "We’re looking for a creative professional to produce engaging AI-generated content and edit it into polished videos. The role includes developing compelling concepts, creating high-quality video content, and refining final edits for a professional audience. You should be comfortable working independently, meeting deadlines, and delivering content that is visually appealing and aligned with our brand. Experience with AI tools and video production is important for success in this role.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:09:48.725000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130781883311321633",
+      "url": "https://www.upwork.com/jobs/~022130781883311321633?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI-Native Meta Ads Creative Strategist: Static & Video Ads",
+      "title": "Xpand — три статичні реклами й два відео еластичних шнурків",
+      "kind": "mixed",
+      "aiRole": "generation",
+      "client": "Xpand Inc., Канада",
+      "about": "Бренд еластичних шнурків, ременів і шкарпеток продає через Shopify та Amazon і тестує креативи з медіабаєром.",
+      "description": "У платній тестовій партії зробити три статичні оголошення і два відео плоских шнурків. Відтворити реальний виріб та підготувати матеріали для Meta.",
+      "tasks": [
+        "Генерувати предметні й lifestyle-сцени, відеодемонстрації та варіанти початку з матеріалів бренду.",
+        "Адаптувати креативи у 9:16, 4:5 і 1:1, додати субтитри для перегляду без звуку.",
+        "Вести журнал тестів і разом із медіабаєром визначати наступні варіанти за результатами."
+      ],
+      "budget": "$30–55/год. Перша партія оплачувана, 3 статичні оголошення + 2 відео. Ціна партії невідома. Вказано близько 10–20 год/тиждень.",
+      "risk": "Обов’язкові три діючі реклами Meta, досвід із брендами з річною виручкою у 7–8 цифр та показники. Підтверджених прикладів такого типу немає. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Чи розглянете предметні демо для платного етапу за фіксованою ціною, якщо немає трьох посилань на діючі Meta ads?",
+      "payment": "hourly",
+      "country": "Канада",
+      "history": "Оплату верифіковано. Контрактів 31, найм 41%. Витрати $61,571.35. Оцінка 4.97/5 (19 відг.).",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 2, запрошень 3, наймів 0, оферів 0. Деталі 10.12.2026 16:10:14 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "09.12.2026 23:49",
+      "score": 74,
+      "cost": 22,
+      "originalDescription": {
+        "text": "Role: AI-Native Meta Ads Creative Strategist (static and video ads)\n\nXpand Inc. is an e-commerce brand. We sell patented no-tie elastic shoelaces, plus belts and socks, through our Shopify store xpandlaces.com and on Amazon US and Amazon Canada. We are looking for someone to create photo and video ads that convert on Meta (Facebook and Instagram).\n\nWhat you'll make\n- Static Meta ads: product shots, lifestyle images, offer and benefit layouts, comparison and social-proof formats.\n- Video Meta ads: hooks, UGC-style ads, product demos and short direct-response videos.\n- AI-generated images and video using tools such as Higgsfield and Seedance, plus similar tools. The product must look exactly like the real one in every frame.\n- Hook and format variations of winning ads, so the media buyer has plenty to test.\n- Deliverables in the ratios Meta needs (9:16, 4:5, 1:1), captioned for sound-off viewing.\n\nHow you'll work\n- We supply product photos, videos and brand assets.\n- You will work closely with our performance ad team (media buyer). After each test, you review the numbers together: hook rate / thumb-stop, hold rate, CTR, CPA and ROAS.\n- From that data, you decide what to make next: which angles, hooks and formats to repeat, change or drop. We want someone analytical enough to read the data and creative enough to turn it into the next batch of ideas.\n- You keep a simple testing log: what was tested, the result, and what you will make next.\n\nMust-haves\n- Hands-on experience creating Meta ad creatives for apparel, footwear, jewelry or beauty brands.\n- Experience with brands doing 7- or 8-figure annual revenue.\n- Real experience with AI image and video tools such as Higgsfield and Seedance, used for paid ads, not just portfolio pieces.\n- A portfolio of live Meta ads you made, with results where possible (hook rate, CTR, CPA, ROAS or spend behind the creative).\n- You can explain why an ad worked or failed using the numbers.\n\nFirst step: paid test batch\nWe start with a small paid test: 3 static ads and 2 video ads for our flat elastic laces. If the quality and thinking are good, the ongoing part-time role follows.\n\nEngagement\nPart-time, about 10-20 hours per week. Ongoing, not a one-off project.\n\nHow to apply\nStart your proposal with the word \"SOCKS\". Proposals that don't will be skipped. Then answer the screening questions with links and numbers. Generic proposals will not be considered.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:10:14.643000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130712506364428090",
+      "url": "https://www.upwork.com/jobs/~022130712506364428090?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Static Ads Strategist | 8-Figure DTC E-commerce Brand",
+      "title": "30+ статичних AI-креативів щотижня для десяти товарів",
+      "kind": "image",
+      "aiRole": "generation",
+      "client": "DTC-бренд із Великої Британії",
+      "about": "Восьмизначний за власним описом інтернет-бренд шукає стратега, який також виготовлятиме рекламу.",
+      "description": "Досліджувати дані покупців і випускати щонайменше 30 готових концепцій статичної AI-реклами на тиждень для портфеля з десяти товарів.",
+      "tasks": [
+        "Пов’язати кожен концепт з товаром, сегментом аудиторії та стадією обізнаності.",
+        "Написати заголовки й текст, виготовити оголошення та варіанти на основі попередніх тестів.",
+        "Розбирати показники креативів разом із маркетинговою командою."
+      ],
+      "budget": "$18–50/год за оголошенням. Запитуваний темп — 30+ концепцій на тиждень, ціна за концепцію або партію невідома.",
+      "risk": "Потрібні 5–10 зразків реклами та доведений досвід масштабування продажів. Продуктові роботи є, таких результатів і тижневої потужності не підтверджено. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Чи можна оцінити три погоджені статичні концепції для одного SKU як першу fixed-price партію?",
+      "payment": "hourly",
+      "country": "Велика Британія",
+      "history": "Оплату верифіковано. Контрактів 6, найм 20%. Витрати $1,998.56. Оцінка 5/5 (4 відг.).",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 3, запрошень 3, наймів 0, оферів 0. Деталі 10.12.2026 16:10:42 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "09.12.2026 19:13",
+      "score": 61,
+      "cost": 20,
+      "originalDescription": {
+        "text": "This role is for someone who can research, ideate and execute high-performing static ad concepts at volume, combining expert AI static ad creation with real copywriting and creative strategy fundamentals.\n\n## The Role\n\nWe're looking for a Static Ads Strategist to join a fast-growing eight-figure DTC e-commerce brand.\n\nYou must have experience scaling DTC brands with static ads. You need to understand direct response, not just design.\n\nThis is a strategy and execution role. You'll be in the roots of our customer data, working alongside our paid marketing team, our video ad strategist and our CMO to ideate concepts, then building those concepts into finished static ads yourself.\n\nWe have a portfolio of 10 products, each speaking to different audience pockets. You'll move between them every week, building concepts that are specific to each product and the customer it serves.\n\nThe goal isn't to make statics that look good. The goal is to make statics that perform.\n\n## What You'll Own\n\nYou'll be responsible for producing **30+ static ad concepts per week**, consistently.\n\nYou'll own the static ad pipeline from research and ideation through to finished creative, and you'll be accountable for learning from the results.\n\n## Your responsibilities will include:\n\n- Researching our customer data, reviews, surveys and ad account performance to find concepts worth testing.\n- Ideating static ad concepts with our paid marketing team, video ad strategist and CMO.\n- Defining the intent behind every concept: awareness stage, product SKU and angle.\n- Writing the headlines and copy for your own concepts.\n- Creating finished static ads using AI tools to a professional standard.\n- Running a blended testing mix each week: new angles, iterations on winning angles, iterations on winning static ads, and static versions of winning video ads.\n- Building concepts across all 10 products and the different audience pockets each one reaches.\n- Analysing performance data in depth and feeding the learnings into the next batch.\n- Tracking which static ad formats are working, both in our category and across e-commerce as a whole.\n- Bringing new formats, angles and ideas to the team without being asked.\n\n## Who We're Looking For\n\n**Non-negotiables**\n\n- Proven experience scaling DTC or e-commerce brands with static ads.\n- Expert-level AI static ad creation, with real examples to show.\n- Strong copywriting fundamentals. You can write a headline that stops the scroll and sells.\n- Strong creative strategy fundamentals: awareness stages, angles, hooks, desire, proof and offer.\n- Deep comfort with data. You go into the numbers and the customer research, and you enjoy it.\n- Ability to produce 30+ concepts per week without quality collapsing.\n- Ability to switch between multiple products and audiences in the same week.\n- A portfolio of performance-focused static ads, not only polished brand creative.\n- Clear communication and the ability to collaborate closely with a paid marketing and creative team.\n\nExperience working on a multi-product portfolio and at eight-figure scale is particularly relevant. Please be specific about the brands, spend levels and results you have personally been responsible for.\n\n## The Mindset\n\nWe're looking for someone who is:\n\n- Obsessive about their craft and driven to be the best in their field.\n- AI-driven by default, always looking for a faster and better way to produce.\n- Obsessed with data and with understanding the customer.\n- Intentional. Nothing goes out without a reason behind it.\n- Proactive rather than reactive.\n- Constantly learning and developing their skill set.\n- Looking for a long-term position, not a short-term contract.\n\nIf you need every concept handed to you before you can start, this isn't the right role.\n\n## What Great Looks Like\n\nA great static ads strategist can explain the reasoning behind every ad they ship.\n\nFor every concept, you should be able to answer:\n\n- Which product is this for, and which audience pocket?\n- What awareness stage is this customer at?\n- What is the angle, and what data or customer insight is it built on?\n- Is this a new angle, or an iteration on a proven winner?\n- What are we testing, and what will we learn if it wins or loses?\n- Is this the strongest format for this idea?\n\nSuccess means a consistent weekly output of intentional concepts, a healthy balance of new tests and iterations, and a growing number of statics that scale.\n\n## AI Static Ad Capability\n\nAI is a core part of this role, not an optional extra.\n\nYou should be comfortable producing production-ready static ads across formats such as:\n\n- Product-led statics\n- Headline and offer-led statics\n- Native and editorial-style statics\n- Testimonial and review-based statics\n- Comparison and us-versus-them statics\n- Visual metaphors and scroll-stopping concepts\n- Static adaptations of winning video ads\n\nWe want to see real examples of your AI static work and understand which tools and models you used, and what you used each for.\n\n## Output & Working Rhythm\n\n- **30+ static ad concepts per week.**\n- A blended mix of new angles, winning-angle iterations, winning-static iterations and winning-video adaptations.\n- Concepts spread across a 10-product portfolio.\n- Regular ideation with the paid marketing team, video ad strategist and CMO.\n- Fast iteration based on performance data and creative feedback.\n\nWe care about output, but volume without intent is not the goal. We want someone who can build a repeatable workflow that delivers both.\n\n## Growth Opportunity\n\nThis is intended to be a long-term position in a fast-growing brand.\n\nThere is significant room to grow, both in the scope of the role and in compensation. The right candidate will be compensated accordingly, and that will rise as your impact does.\n\n## Team Environment\n\nYou'll be joining a highly driven team at an eight-figure DTC e-commerce brand.\n\nCreative is one of the most important growth levers in the business, and static ads are a major part of it. That means this role comes with real ownership and real expectations.\n\nOnly apply if you're excited by a fast-moving, high-performance environment and want to take responsibility for an area that directly impacts the growth of the company.\n\n## Application Process\n\nStart your application with the word **\"STATIC\"**.\n\nIf your application doesn't begin with that word, we'll assume you haven't read the full brief.\n\nThen include:\n\n- Links to your 5–10 strongest static ads, with the results if you can share them.\n- Your availability and time zone.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:10:42.672000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130750170798613068",
+      "url": "https://www.upwork.com/jobs/~022130750170798613068?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI UGC & Video Creator & Meta Ads Specialist for a New E-commerce Brand",
+      "title": "AI UGC і запуск Meta Ads для нового e-commerce бренду",
+      "kind": "video",
+      "aiRole": "generation",
+      "client": "Новий бренд, клієнт із Пакистану",
+      "about": "Формує команду з одного або двох фахівців для виробництва креативів і ведення реклами.",
+      "description": "Створювати реалістичні AI UGC, предметні ролики, озвучення й варіації гачків. Окрема частина роботи — кампанії Facebook та Instagram і аналіз результатів.",
+      "tasks": [
+        "Підготувати відеорекламу з кількома початками, субтитрами й озвученням.",
+        "Адаптувати матеріал під рекламні майданчики та узгодити розподіл креативної роботи й медіабаїнгу."
+      ],
+      "budget": "$10–20/год. Немає визначеної кількості оплачуваних роликів.",
+      "risk": "Клієнт просить 3–5 AI UGC, скриншоти Ads Manager і результати власних кампаній. Таких доказів немає, але клієнт допускає поділ роботи. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Чи може окремий виконавець взяти тільки створення AI-креативів за фіксованою ціною?",
+      "payment": "hourly",
+      "country": "Пакистан",
+      "history": "Статус верифікації оплати MCP не надав. Контрактів 0, найм 0%. Відгуків немає.",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 2, запрошень 5, наймів 0, оферів 0. Деталі 10.12.2026 16:11:05 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "09.12.2026 21:43",
+      "score": 45,
+      "cost": 8,
+      "originalDescription": {
+        "text": "We're launching a new e-commerce brand and looking for 1–2 skilled freelancers to help us build our advertising and creative production from the ground up.\n\nWe're looking for people who understand more than just video editing or campaign setup. We want creative thinkers who understand customer psychology, know how to develop compelling ad concepts, and can turn good creatives into effective advertising campaigns.\n\nThis is a new brand, so we're looking for someone who can grow with us and potentially become a long-term part of the team.\n\n What You'll Be Responsible For\n\n1. AI UGC & Video Ad Creation\n- Create realistic AI-generated UGC videos.\n- Produce AI product ads, lifestyle commercials and promotional videos.\n- Develop different hooks, scripts, storytelling angles and creative concepts.\n- Create AI voiceovers, captions, subtitles and engaging visuals.\n- Produce multiple creative variations for testing.\n- Adapt videos for Facebook, Instagram Reels and other advertising platforms.\n\n2. Meta Ads Management\n- Set up, launch and manage Facebook and Instagram ad campaigns.\n- Research audiences, competitors and advertising opportunities.\n- Develop campaign strategies and test different creatives.\n- Monitor CPC, CPM, CTR, CPA, conversion rates and ROAS.\n- Optimize campaigns based on actual performance data.\n- Identify winning creatives and scaling opportunities.\n\n3. Creative Strategy & Performance\nWe don't want random videos just for the sake of having content. We want someone who understands why customers buy, what makes them stop scrolling, and how to communicate product value through advertising.\n\n Show Us Your Previous Work (Important)\n\nWe want to see real examples of your experience.\n\nPlease share:\n\n1. At least 3–5 AI UGC or AI-generated video ads you've created.\n2. Examples of creatives you have actually used in live Meta ad campaigns.\n3. Meta Ads Manager screenshots or case studies showing campaign spend, purchases, revenue and ROAS.\n4. Examples of campaigns where you personally managed the advertising.\n5. Any experience working with new e-commerce brands or scaling online stores.\n\n Who We're Looking For\n- Proven experience creating AI UGC and performance-focused video ads.\n- Practical experience managing Meta advertising campaigns.\n- Strong understanding of e-commerce marketing and customer psychology.\n- Ability to develop hooks, scripts and creative strategies independently.\n- Experience analyzing campaign data and optimizing for purchases.\n- Good communication and a long-term working mindset.\n\n How to Apply\n\nPlease answer these questions in your proposal:\n\n1. How many years of experience do you have with AI UGC and Meta Ads?\n2. Which AI video tools do you use?\n3. Share a link of your portfolio UGC ads that you personally created?\n4. Have you run those creatives in live paid campaigns? Please share examples.\n5. What's the highest ROAS you've personally achieved? Include ad spend, revenue, timeframe and your role in the campaign.\n\nWe're open to hiring one freelancer who can handle both creative production and advertising, or two specialists who work together.\n\nOur goal is to build a profitable e-commerce brand, test different advertising strategies, identify winning creatives and develop a long-term growth partnership with the right people.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:11:05.100000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130642958211641472",
+      "url": "https://www.upwork.com/jobs/~022130642958211641472?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI UGC Video Creator For  eCommerce Brand",
+      "title": "AI-ролики й щоденне ведення реклами для бренду догляду за зубами",
+      "kind": "video",
+      "aiRole": "generation",
+      "client": "DTC-бренд догляду за ротовою порожниною, Нігерія",
+      "about": "Засновник передає щоденну роботу з налаштованою системою на базі Claude Projects і Skills.",
+      "description": "Створювати новий AI-відеоконцепт кожні 3–4 дні з кількома гачками, ставити матеріали в чергу та двічі на день перевіряти Meta Ads.",
+      "tasks": [
+        "Вести цикл від дослідження й сценарію до AI-відео, озвучення, субтитрів і черги публікацій.",
+        "Двічі на день перевіряти кампанії, документувати зміни та складати щоденні й тижневі звіти."
+      ],
+      "aiNote": "Новые AI-видеоконцепты и вариации входят в обязательный результат наряду с управлением рекламой.",
+      "budget": "$100 fixed. Який період роботи та скільки концепцій оплачуються цією сумою, не вказано.",
+      "risk": "Невідомо, чи $100 покриває один креатив або щоденні операції. Немає підтвердженого oral-care UGC або кейсу ведення Meta Ads.",
+      "question": "Який період і кількість варіантів покривають $100 та чи можна окремо оцінити створення відео?",
+      "payment": "fixed",
+      "country": "Нігерія",
+      "history": "Статус верифікації оплати MCP не надав. Контрактів 0, найм 0%. Відгуків немає.",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 1, запрошень 1, наймів 0, оферів 0. Деталі 10.12.2026 16:11:24 за Києвом. Подача доступна, заявки з цього акаунта немає.",
+      "status": "reserve",
+      "published": "09.12.2026 14:37",
+      "score": 39,
+      "cost": 8,
+      "originalDescription": {
+        "text": "We are a DTC oral care brand: gum care, enamel repair, breath care. We sell through Meta ads and organic Instagram reels. Almost all of our creative production already runs on Claude: research, scripts, AI video, posting queue and daily ad checks are built as Claude Projects and Skills. The founder currently runs all of it alone. We need one person to take over the daily operation of this system.\n\nWhat you will do\n- Run our Claude workflow every day: ad research, scripts, AI video production (Kling, Seedance, Omni, ElevenLabs), captions, posting queue\n- Check Meta Ads Manager twice a day, apply the daily recommendations (pause, scale, launch new tests) and keep the change log\n- Launch a new creative concept every 3 to 4 days with several hook variations, and move winners into scaling campaigns\n- Write short daily and weekly reports: what worked, what didn't, what's next\n- Improve our skills and prompts when you see a better way",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:11:24.746000+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2131018076265622176",
+      "url": "https://www.upwork.com/jobs/~022131018076265622176?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Creative Strategist for Meta Ads",
+      "title": "Креативна стратегія добавок для іспанського ринку",
+      "kind": "strategy",
+      "aiRole": "partial",
+      "client": "DTC-бренд жіночих добавок в Іспанії",
+      "about": "Працює з внутрішніми AI-агентами, медіабаєром та UGC-креаторами.",
+      "description": "Планувати варіанти реклами за тижневими й місячними даними, готувати брифи та ітерації. Відео і статику допомагають виробляти внутрішні AI-агенти.",
+      "tasks": [
+        "Досліджувати відгуки й конкурентів та формулювати гіпотези для UGC-брифів.",
+        "Вибирати нові відео і статичні варіанти за даними за 7 і 30 днів."
+      ],
+      "aiNote": "Заказчик покупает прежде всего стратегию и решения по данным; выпуск ускоряют внутренние AI-агенты.",
+      "budget": "$2 000 fixed. Період і кількість креативів не вказано.",
+      "risk": "Лише пошукова виїмка, повне ТЗ не перевірено. Обов’язкова доказова історія управління щонайменше $100 тис. рекламних витрат. Реклама й брифи іспанською.",
+      "question": "Який період покривають $2 000 та які матеріали стратег має виготовляти особисто?",
+      "payment": "fixed",
+      "country": "Іспанія",
+      "history": "Оплату верифіковано. Опубліковано вакансій 14. Витрати $1,787.09. Оцінка 5/5 (2 відг.).",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Пошук 10.12.2026 16:08:01 за Києвом. Доступність подачі не перевірено.",
+      "status": "skip",
+      "published": "10.12.2026 15:28",
+      "reviewLevel": "search_excerpt",
+      "originalDescription": {
+        "text": "We're a fast-growing DTC women's health supplements brand selling in Spain. We're looking for a Creative Strategist who has already scaled Meta ads for a DTC brand and can prove it with numbers.\n\nThis is not a \"replicate competitor ads\" role. We want someone with real judgement: you analyse, decide what to make next, produce it fast, kill losers, scale winners and find the next winner.\n\nWhat you'll do\n\nResearch: customers, reviews, competitors, new ads, angles, micro-angles, hooks and mechanisms.\nCreate:\nMonthly UGC briefs for our creators \nAI videos.\nStatics.\nLong-form natives.\n\nDecide the next round based on 30-day and 7-day account data plus competitor analysis.\nIterate on existing winners.\nWork directly with the founder and our Media Buyer. \n\nAI is part of the job. We already have in-house AI agents that produce videos, statics and natives fast, so you can test fast. You won't spend your days editing. Your value is your analysis and your creative judgement.\n\nMust have\n\nProven DTC e-commerce experience on Meta.\nAt least $100k managed in ad spend, and you've scaled ads for a DTC brand before.\nYou can show real numbers (spend, ROAS/CPA, before/after).\nYou understand awareness levels and market sophistication, and you build ads for both, not just copies.\nOriginal creative ideas, not only replicating competitors.\nComfortable using AI tools in your workflow.\nExtra Points: Native or fluent Spanish (all ads, briefs and creators are in Spanish).\nYou own outcomes and communicate without being chased.\n\nFreelancers only. **No agencies**\n\nTo apply (applications without these will be ignored):\n\nStart your proposal with the word \"WINNER\".\nAttach your portfolio with ads you created.\nShare 1-2 case studies with numbers: brand type, monthly spend, results, and what you changed creatively to get them (in detail).\nAnswer the screening questions.\n\nWhat's the highest monthly Meta spend you've managed creatives for, and for which kind of DTC brand?\n\nWalk us through one winning ad you made: the awareness level, angle and hook, and why it worked.\n\nAn ad has been winning for 3 weeks and is now fatiguing. What exactly do you do in the next 7 days?\n\nHow do you use AI in your creative process today?",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:08:01.336000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130964796000938656",
+      "url": "https://www.upwork.com/jobs/~022130964796000938656?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Creative Strategist (Meta Ads, DTC)",
+      "title": "Flown Beauty — брифи для AI-відеоредакторів",
+      "kind": "strategy",
+      "aiRole": "partial",
+      "client": "Flown Beauty, Нідерланди",
+      "about": "Бренд пристроїв для волосся наймає трьох стратегів для реклами жінкам 45+.",
+      "description": "Писати від 25 концепцій щотижня, готувати редакторам брифи для AI-відео на 2–5 хвилин, переглядати показники й керувати роботою команди.",
+      "tasks": [
+        "Перетворювати дані аудиторії на концепції реклами та докладні брифи.",
+        "Перевіряти результати разом із редакторами й вести робочі матеріали в Notion."
+      ],
+      "aiNote": "Стратег пишет бриф и руководит; видео по нему производят редакторы.",
+      "paidScopeConfirmed": true,
+      "budget": "$24–46/год у полі. В описі база $4 000–8 000/місяць + відсоток рекламних витрат за роль із мінімумом 25 концепцій на тиждень.",
+      "risk": "Лише пошукова виїмка, повне ТЗ не перевірено. Конкретну базу прив’язують до підтверджених витрат, мінімум $100 тис./місяць. Відсоток не зазначено. Потрібна згода клієнта на fixed-price.",
+      "question": "Яка база й відсоток застосуються до конкретного виконавця та чи можливий фіксований етап?",
+      "payment": "hourly",
+      "country": "Нідерланди",
+      "history": "Оплату верифіковано. Опубліковано вакансій 57. Витрати $19,017.63. Оцінка 4.99/5 (12 відг.).",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Пошук 10.12.2026 16:08:01 за Києвом. Доступність подачі не перевірено.",
+      "status": "skip",
+      "published": "10.12.2026 13:48",
+      "reviewLevel": "search_excerpt",
+      "originalDescription": {
+        "text": "Hiring 3 Creative Strategists\nBudget: USD 4,000–8,000/month base plus a percentage of ad spend\n\nWe're Flown Beauty, a DTC hair tools and beauty brand for women 45+. Our creative strategists run concepts carrying $500k to $1M in monthly Meta spend, and we're adding a strategist who can write ads that scale.\n\nPlease only apply if you have personally written ads or owned an account managing at least $100k/month in DTC ad spend (Meta preferred) and have hands-on experience with AI ads. We will ask you to name the concepts and back up the numbers.\n\nCompensation: USD 4,000–8,000/month base plus a percentage of ad spend. Where you land in the base range depends on the ad spend you can prove. The higher the verified monthly spend you've managed, the higher the base we'll consider. For example, proof of $500k/month will be valued differently from proof of $100k/month.\n\nWhat you'll do:\n\n- Write and ship a minimum of 25 ad concepts every week, with a focus on TOF ads that convert cold traffic\n- Brief 2 to 5 minute AI video ads (avatars, AI voice, AI visuals) clearly enough that editors can produce them without follow-up questions\n- Review spend, hook rate, hold rate, CTR, CPA and ROAS weekly; kill losers fast, scale and iterate on winners\n- Lead a pod of AI video editors: well-prepared calls, sharp feedback, and honest flags on performance\n- Work daily in Notion (briefs, creative database, dashboards)\n\nWhat you bring:\n\n- Proven scale: a minimum of $100k/month in DTC ad spend managed, with proof (Ads Manager screenshots or a reference)\n- Hands-on experience with AI ads and working with AI video editors\n- Deep direct-response copywriting (Schwartz, Breakthrough Advertising: market sophistication, awareness stages, belief shifts) written from real customer language\n- The capacity to ship 25 concepts a week without dropping quality\n- A data-led approach to iteration and fast responsiveness\n- Daily Notion fluency\n\nBonus: women 45+, beauty, haircare or personal care experience.\n\nHow to apply\n\nSubmit the following:\n\n- Your portfolio of winning ads, with spend figures\n- One concept you wrote that scaled a minimum of $100k/month: what it was and why it worked (a short paragraph is enough)\n- Your time zone and availability",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:08:01.336000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130818059404698188",
+      "url": "https://www.upwork.com/jobs/~022130818059404698188?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Professional Video Editor for Ads",
+      "title": "Монтаж товарної реклами й роликів для сервісних бізнесів",
+      "kind": "video",
+      "aiRole": "partial",
+      "client": "Рекламна команда, Нігерія",
+      "about": "Веде рекламу для різних галузей і планує 6–10 оригінальних роликів на тиждень.",
+      "description": "Монтувати фото, вихідне відео, стоки й озвучення у рекламу кількох форматів. Відбір передбачає платний тест на 30–45 секунд.",
+      "tasks": [
+        "Розробити гачок, монтаж, субтитри, звуковий дизайн і заклик до дії.",
+        "Здавати редаговані проєкти й адаптації 9:16, 4:5, 1:1 та 16:9."
+      ],
+      "aiNote": "AI-assisted production названа преимуществом; основной результат — профессиональный монтаж.",
+      "budget": "$5 fixed у полі. Ціну обов’язкового платного тесту й подальшу місячну оплату не розкрито.",
+      "risk": "Лише пошукова виїмка, повне ТЗ не перевірено. Клієнт вимагає по три приклади товарної та сервісної відеореклами; оплата обсягу 6–10 роликів на тиждень невідома.",
+      "question": "Який окремий бюджет платного тесту і скільки адаптацій потрібно здати за нього?",
+      "payment": "fixed",
+      "country": "Нігерія",
+      "history": "Оплату верифіковано. Опубліковано вакансій 32. Витрати $911.44. Оцінка 4.82/5 (8 відг.).",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 6, запрошень 9, наймів 0, оферів 0. Пошук 10.12.2026 16:08:01 за Києвом. Доступність подачі не перевірено.",
+      "status": "skip",
+      "published": "10.12.2026 02:13",
+      "reviewLevel": "search_excerpt",
+      "originalDescription": {
+        "text": "We are looking for a highly skilled, experienced and creative video editor to join our growing advertising and creative production team on a long-term basis.\n\nWe work with businesses, companies and brands across different industries and countries, helping them generate sales and qualified leads through paid advertising.\n\nWe need someone who understands how to create persuasive, attention-grabbing video advertisements for both physical products and service-based businesses.\n\nWe are not looking for someone who simply cuts videos, adds transitions and inserts subtitles.\n\nWe need a creative professional who understands customer psychology, storytelling, advertising hooks and how to communicate product benefits and service advantages in a way that encourages potential customers to take action.\n\nTypes of Videos You Will Create\n\nProduct advertising videos.\n\nService-based business advertisements.\n\nDirect-response video ads.\n\nEcommerce product demonstration videos.\n\nUGC-style advertisements.\n\nCinematic product commercials.\n\nProblem-and-solution advertisements.\n\nVoiceover advertisements.\n\nCorporate promotional videos.\n\nMotion graphics and animated advertisements.\n\nReal estate advertisements.\n\nSoftware and technology advertisements.\n\nVideo sales letters.\n\nFacebook, Instagram, TikTok and YouTube advertisements.\n\nYour Responsibilities\n\nTransform product images, raw footage, scripts and voiceovers into persuasive video advertisements.\n\nCreate professional advertisements even when limited product footage is available.\n\nResearch successful advertisements and develop creative editing concepts.\n\nCreate compelling hooks that capture attention within the first three seconds.\n\nCommunicate product benefits and service advantages through visual storytelling.\n\nSource relevant and properly licensed stock footage, music and sound effects.\n\nCreate professional animations, motion graphics and visual effects where necessary.\n\nProduce multiple advertising variations for creative testing.\n\nEdit videos in 9:16, 4:5, 1:1 and 16:9 formats.\n\nWork with our creative strategists and media buyers.\n\nImprove advertising videos based on campaign performance and feedback.\n\nDeliver high-quality work consistently and meet agreed deadlines.\n\nProvide organised and editable project files.\n\nRequired Skills\n\nProven professional video editing experience.\n\nStrong portfolio of product and service advertising videos.\n\nExperience creating direct-response advertisements.\n\nExcellent storytelling and visual communication skills.\n\nStrong understanding of persuasive advertising.\n\nProfessional motion graphics and animation skills.\n\nExcellent sound design, colour grading and typography skills.\n\nAbility to create international-standard advertising content.\n\nAbility to work independently without constant supervision.\n\nAbility to implement feedback and revisions quickly.\n\nExcellent communication and attention to detail.\n\nEditing Software\n\nYou should be proficient in one or more of the following:\n\nAdobe Premiere Pro\n\nAdobe After Effects\n\nDaVinci Resolve\n\nFinal Cut Pro\n\nCapCut Pro\n\nExperience with AI-assisted video production, realistic voiceovers, product animation and advanced creative tools is an added advantage.\n\nHowever, we are looking for genuine creative and professional editing skills, not someone who relies entirely on AI-generated videos.\n\nIndustries You Will Work With\n\nEcommerce businesses\n\nBeauty and skincare brands\n\nPerfume and luxury brands\n\nFashion and clothing brands\n\nReal estate companies\n\nTechnology and software companies\n\nProfessional service businesses\n\nCorporate brands\n\nSmall and medium-sized businesses\n\nPractical Video Editing Assessment — Compulsory\n\nYou must be willing to create a custom sample advertising video as part of our selection process.\n\nShortlisted candidates will receive a paid practical assessment through Upwork before being considered for a long-term contract.\n\nWe may provide a physical product or service-based business brief and ask you to create a persuasive 30–45-second advertisement.\n\nYour sample must demonstrate:\n\nA powerful opening hook.\n\nProfessional video editing.\n\nPersuasive advertising messaging.\n\nCreative visual storytelling.\n\nProfessional sound design.\n\nEngaging captions and typography.\n\nClear presentation of product or service benefits.\n\nA compelling call to action.\n\nSuitability for Facebook and Instagram paid advertising.\n\nWe will assess your creativity, editing quality, ability to follow instructions and understanding of advertising.\n\nPlease do not apply if you are unwilling to complete a paid sample assessment.\n\nLong-Term Opportunity\n\nWe are looking to establish a long-term working relationship with a reliable professional who can consistently produce high-quality advertising videos for multiple businesses.\n\nOur initial production target is approximately 6–10 original advertising videos per week, depending on project complexity and agreed workload.\n\nThere will be opportunities for consistent projects and increased responsibilities as our client base grows.\n\nHow to Apply\n\nPlease include the following in your proposal:\n\nA brief introduction about yourself.\n\nYour years of professional video editing experience.\n\nYour portfolio of advertising videos.\n\nThree product advertising videos you have personally edited.\n\nThree service-based advertising videos you have personally edited.\n\nThe editing software you use.\n\nYour expected monthly rate for ongoing work.\n\nYour weekly production capacity.\n\nYour availability to begin.\n\nConfirmation that you are willing to complete a paid sample video assessment.\n\nStart your proposal with \"PERFORMANCE VIDEO EDITOR\" so we know you have read the complete job description.\n\nWe are looking for quality, creativity, consistency and professionalism.\n\nIf you understand how to create videos that do more than look beautiful — videos designed to persuade potential customers and support business growth — we would love to hear from you.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:08:01.336000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2130667234041102138",
+      "url": "https://www.upwork.com/jobs/~022130667234041102138?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Ecommerce Graphic Designer | Product Imagery, Video and Conversion Testing",
+      "title": "Товарні галереї, A+ Content і відео для маркетплейсів",
+      "kind": "mixed",
+      "aiRole": "partial",
+      "client": "Портфель споживчих брендів, США",
+      "about": "Шукає дизайнера для Amazon, Walmart, власних сайтів і роздрібних матеріалів.",
+      "description": "Досліджувати відгуки покупців, перетворювати фото й відеоматеріали на галереї, A+ Content і соціальні відео та тестувати варіанти.",
+      "tasks": [
+        "Запропонувати послідовність переваг товару на основі відгуків і повернень.",
+        "Верстати, ретушувати й монтувати матеріали з точним масштабом і кольором продукту.",
+        "Готувати варіанти для перевірки кліків, конверсії або утримання уваги."
+      ],
+      "aiNote": "AI-инструменты входят в рабочий процесс дизайнера; генерация не выделена как обязательный итог.",
+      "budget": "$10–20/год, довгострокова часткова зайнятість.",
+      "risk": "Лише пошукова виїмка, повне ТЗ не перевірено. Потрібні готова галерея та відео з вихідних фото чи кадрів. На момент пошуку на цій вакансії один найм. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Який SKU і яку конкретну галерею або відео можна виділити у фіксований перший етап?",
+      "payment": "hourly",
+      "country": "США",
+      "history": "Оплату верифіковано. Опубліковано вакансій 261. Витрати $68,338.28. Оцінка 4.97/5 (57 відг.).",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 0, наймів 1, оферів 0. Пошук 10.12.2026 16:07:32 за Києвом. Доступність подачі не перевірено.",
+      "status": "reserve",
+      "published": "09.12.2026 16:13",
+      "reviewLevel": "search_excerpt",
+      "originalDescription": {
+        "text": "We’re hiring a graphic designer to own product imagery and short videos for our consumer brands. This is an ongoing, part time role open to independent designers and agencies worldwide. You’ll take new products from brief to finished creative and improve existing work across Amazon, Walmart, our websites, social media, and retail.\n\nWHAT YOU’LL OWN\n\nCustomer research. Use reviews, return reasons, and search data to identify why people buy, what makes them hesitate, and what our images leave unanswered. Recommend the search terms and product attributes that matter most, and decide which benefits to show first.\n\nDesign and production. Turn product photos and raw footage into listing galleries, A+ Content, website imagery, social videos, and retail materials. You should be fluent across AI image and video tools and able to handle the layout, retouching, and editing yourself.\n\nBrand consistency. Work through the portfolio with each brand’s guide in hand. Keep its products recognizable across listings and channels while adapting the composition, copy, and pacing to where the work will appear. Product details, scale, and color need to stay accurate.\n\nTesting and iteration. Choose what to test, produce variations quickly, and use the results to decide what changes next. That could mean testing a main image for clicks, a gallery sequence for conversion, or a video opening for viewer retention.\n\nTO APPLY\n\nShow us your strongest example of using customer insight to sell a product visually. Share a listing gallery or campaign you personally designed, then pick the image that best demonstrates your judgment. What did you learn about the buyer, and how did that change what you showed? If you tested two versions, show them side by side and share the result.\n\nInclude a short product video you created from raw photos or footage. Briefly tell us what you handled yourself and where AI fit into your process. If you’re applying as an agency, submit work by the designer who would handle this role.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:07:32.846000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
+    },
+    {
+      "id": "2129060533441360471",
+      "url": "https://www.upwork.com/jobs/~022129060533441360471?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Product Description Writer – Demonia Footwear & Gothic Fashion (NO AI)",
+      "title": "Demonia — 50 описів взуття, клієнт забороняє AI у текстах",
+      "kind": "strategy",
+      "aiRole": "none",
+      "client": "Австралійський продавець альтернативного взуття",
+      "about": "Потрібен автор товарних описів, який орієнтується в готичній моді та стилістиці Demonia.",
+      "description": "Написати 50 індивідуальних описів взуття Demonia, орієнтовно по 60 слів, із практичними відомостями про посадку та стиль.",
+      "tasks": [
+        "Підготувати окремі англомовні описи для 50 моделей.",
+        "Описувати вигляд, поєднання з одягом і властивості моделі власними словами."
+      ],
+      "aiNote": "Прямой запрет распространяется на написание и редактирование товарных описаний обуви.",
+      "budget": "$250 fixed за 50 описів (близько $5 за опис).",
+      "risk": "Лише пошукова виїмка, повне ТЗ не перевірено. Клієнт прямо забороняє AI у текстах і в запитуваному зразку. Архівний сигнал про fashion-копірайтинг, опублікований 5 грудня.",
+      "question": "Чи надаються офіційні дані про розміри, матеріал і посадку для кожного з 50 артикулів?",
+      "payment": "fixed",
+      "country": "Австралія",
+      "history": "Оплату верифіковано. Опубліковано вакансій 4. Витрати $100.00.",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 2, запрошень 2, наймів 0, оферів 0. Пошук 10.12.2026 16:07:17 за Києвом. Доступність подачі не перевірено.",
+      "status": "skip",
+      "published": "05.12.2026 05:49",
+      "reviewLevel": "search_excerpt",
+      "originalDescription": {
+        "text": "We are an established Australian alternative footwear retailer looking for a creative product description writer with genuine knowledge of Demonia footwear and gothic fashion.\n\nWe want someone who can develop a distinctive brand voice, connect with younger generations and speak their language naturally while providing useful product information.\n\n**What We're Looking For**\n\n- Strong knowledge of Demonia footwear and gothic fashion.\n- Understanding of different fashion aesthetics, including romantic goth, Victorian goth, steampunk, punk, Y2K, grunge and cyberpunk.\n- Ability to identify a shoe's fashion aesthetic and naturally incorporate it into the description.\n- Ability to provide relevant styling advice, outfit combinations and suitable occasions.\n- Ability to explain practical information about fit, comfort, design and functionality.\n- Natural, engaging writing without forced slang or exaggerated marketing language.\n- Understanding of customer-focused SEO.\n\nEvery description should have its own personality. We do not want generic, repetitive content or unnecessary filler.\n\n**Project Details**\n\n- 50 Demonia product descriptions.\n- Approximately 60 words per description.\n- Fixed budget: $250.\n- Potential for ongoing work.\n\n**Absolutely No AI Writing**\n\nAll descriptions must be written entirely by you. AI-generated, AI-rewritten or AI-assisted writing will not be accepted. We are paying for your creativity, fashion knowledge and individual writing style.\n\n**How to Apply**\n\nPlease briefly introduce yourself, explain your familiarity with Demonia and gothic fashion, and include a short product description (approximately 60 words) for the following product:\n\nhttps://otherworldshoes.com.au/products/swing-815-black-pu\n\nYour sample should demonstrate your brand voice, fashion knowledge, styling advice and ability to provide useful information to potential customers.\n\nPlease do not copy the existing product description or use AI to complete the sample.\n\nWe are looking for someone who understands the culture behind the products, not just someone who can describe a pair of boots.",
+        "quality": "full",
+        "retrievedAt": "2026-12-10T14:07:17.507000+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-10T14:07:16+00:00",
+      "firstSeen": "2026-12-10T14:07:16+00:00",
+      "sourceReport": "live_20261210T140716Z.md"
     }
   ],
-  "updated": "2026-12-10T13:19:17+00:00",
+  "updated": "2026-12-10T14:07:16+00:00",
   "incomplete": 0,
   "retention": "persistent",
   "restored": {
