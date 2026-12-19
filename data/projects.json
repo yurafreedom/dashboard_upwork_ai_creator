@@ -54841,7 +54841,7 @@
       "risk": "Основний обсяг — координація та контроль якості. Матеріали клієнта мають обмеження на завантаження у сторонні сервіси. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Які сервіси дозволені для транскрипції й де зберігаються вихідні файли?",
       "history": "витрати $23,385.87, рейтинг 4.75/5 (15 відгуків)",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 10, запрошень 25, наймів 3, оферів 1. Перевірено в пошуку 19.12.2026 10:00:17 за Києвом. Оферів стало 1 (було 0), запрошених на інтерв’ю 10 (було 11).",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 10, запрошень 25, наймів 4, оферів 0. Перевірено в пошуку 19.12.2026 21:04:11 за Києвом. Зміна від попереднього спостереження — наймів 3 → 4, оферів 1 → 0.",
       "published": "08.12.2026 07:01",
       "status": "skip",
       "originalDescription": {
@@ -54854,7 +54854,7 @@
       "checked": "2026-12-08T07:58:26+00:00",
       "firstSeen": "2026-12-08T07:58:26+00:00",
       "sourceReport": "live_20261208T075826Z.md",
-      "statusChecked": "2026-12-19T08:00:02+00:00"
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2130164351700791895",
@@ -65391,7 +65391,7 @@
       "payment": "hourly",
       "budget": "$8–16/год. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
       "history": "Перевірка клієнта — немає даних.",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 1, наймів 0, оферів 0. Перевірено 18.12.2026 10:00 за Києвом.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 0, запрошень 1, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:05:07 за Києвом. Зміна від попереднього спостереження — заявок 10–15 → 15–20.",
       "published": "17.12.2026 22:01",
       "reviewLevel": "search_excerpt",
       "status": "reserve",
@@ -65404,7 +65404,8 @@
       },
       "checked": "2026-12-18T07:58:53+00:00",
       "firstSeen": "2026-12-18T07:58:53+00:00",
-      "sourceReport": "live_20261218T075853Z.md"
+      "sourceReport": "live_20261218T075853Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "title": "Короткі AI-кліпи для соцмереж і маркетингу",
@@ -66369,7 +66370,7 @@
       "risk": "У полі $20, але клієнт просить ціну за ролик. Жанрового демо AI-ведучого та нормативу часу немає.",
       "question": "Яку довжину, мову і кількість версій має оплачуваний тест?",
       "history": "Статус верифікації клієнта VERIFIED. Витрати $71.00. 5/5 (5 відг.). Частка найму 69%. Контрактів 9.",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 1, запрошень 1, наймів 0, оферів 0. Перевірено 18.12.2026 16:10 за Києвом. Подача доступна.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 1, наймів 0, оферів 1. Перевірено в пошуку 19.12.2026 21:05:07 за Києвом. Зміна від попереднього спостереження — оферів 0 → 1, запрошено на інтерв’ю 1 → 0.",
       "published": "18.12.2026 12:19",
       "status": "reserve",
       "aiRole": "generation",
@@ -66394,7 +66395,8 @@
       },
       "checked": "2026-12-18T14:07:11+00:00",
       "firstSeen": "2026-12-18T14:07:11+00:00",
-      "sourceReport": "live_20261218T140711Z.md"
+      "sourceReport": "live_20261218T140711Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2133862691716361487",
@@ -66871,7 +66873,7 @@
       "risk": "Потрібні темп щоденної роботи й упевнене ручне редагування. Жанрових рекламних результатів і досвіду з усім переліком форматів не підтверджено. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Скільки різних форматів входять у першу партію й чи можна оформити її за фіксованою ціною?",
       "history": "Статус верифікації клієнта VERIFIED · витрати $16,018.06 · 4.95/5 (3 відг.) · оголошень 16.",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 3, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 10:00:59 за Києвом.",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 6, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:39 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 3 → 6.",
       "published": "19.12.2026 07:53",
       "aiRole": "generation",
       "reviewLevel": "search_excerpt",
@@ -66886,7 +66888,8 @@
       },
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
-      "sourceReport": "live_20261219T080002Z.md"
+      "sourceReport": "live_20261219T080002Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134161433301746731",
@@ -67018,7 +67021,7 @@
       "risk": "В описі оплату прив’язано до 15% виручки або GMV. Гарантована оплата за виробництво відсутня. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Яку суму клієнт готовий зафіксувати за перший ролик незалежно від продажів?",
       "history": "Статус верифікації клієнта VERIFIED · витрати $24,899.20 · 2.2/5 (1 відг.) · оголошень 2.",
-      "activity": "Заявок 15–20, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 17:07:02 за Києвом. Дані з пошуку; статус і можливість подачі окремо не перевірено.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 9, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:05:07 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 0 → 9.",
       "published": "19.12.2026 06:11",
       "aiRole": "generation",
       "reviewLevel": "search_excerpt",
@@ -67033,7 +67036,7 @@
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
       "sourceReport": "live_20261219T080002Z.md",
-      "statusChecked": "2026-12-19T15:06:48+00:00"
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134118774354234380",
@@ -67091,7 +67094,7 @@
       "risk": "Потрібні приклади реклами, органічного контенту, розсилок та результати з датами. Власних підтверджених Klaviyo-кейсів немає. Оплату випробування треба уточнити. Потрібна згода клієнта на fixed-price за місячний обсяг. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Які ролики й листи входять у персональний фіксований місячний етап, а які бере засновник?",
       "history": "Статус верифікації клієнта VERIFIED · витрати $20.00 · 5/5 (1 відг.) · оголошень 11.",
-      "activity": "Заявок 5–10, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 10:00:45 за Києвом.",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:53 за Києвом. Зміна від попереднього спостереження — заявок 5–10 → 10–15.",
       "published": "19.12.2026 04:47",
       "aiRole": "partial",
       "reviewLevel": "search_excerpt",
@@ -67107,7 +67110,8 @@
       },
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
-      "sourceReport": "live_20261219T080002Z.md"
+      "sourceReport": "live_20261219T080002Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134116624834888747",
@@ -67165,7 +67169,7 @@
       "risk": "Потрібні досвід додрукарської підготовки, погодження джерел і попередній дозвіл на публічний показ. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Які допуски друкарні для фольги, номера й вильотів треба закласти у пробну картку?",
       "history": "Статус верифікації клієнта VERIFIED · витрати $14,679.58 · 5/5 (13 відг.) · оголошень 21.",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 17:07:02 за Києвом. Дані з пошуку; статус і можливість подачі окремо не перевірено.",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 1, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:11 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 0 → 1, заявок 10–15 → 5–10.",
       "published": "19.12.2026 03:18",
       "aiRole": "partial",
       "reviewLevel": "search_excerpt",
@@ -67181,7 +67185,7 @@
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
       "sourceReport": "live_20261219T080002Z.md",
-      "statusChecked": "2026-12-19T15:06:48+00:00"
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134062594349315552",
@@ -67202,7 +67206,7 @@
       "risk": "Високий щоденний обсяг, права на сторонні кліпи та витрати на генерацію не визначені. Клієнт вимагає 3–5 реклам з результатами. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Хто оплачує генерації й який ліміт правок на чотири щоденні відео?",
       "history": "Статус верифікації клієнта VERIFIED · оголошень 5.",
-      "activity": "Заявок 15–20, запрошено на інтерв’ю 1, запрошень 1, наймів 0, оферів 0. Перевірено 19.12.2026 17:07:44 за Києвом. Дані з пошуку; статус і можливість подачі окремо не перевірено.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 2, запрошень 1, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:53 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 1 → 2.",
       "published": "19.12.2026 01:06",
       "aiRole": "generation",
       "reviewLevel": "search_excerpt",
@@ -67217,7 +67221,7 @@
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
       "sourceReport": "live_20261219T080002Z.md",
-      "statusChecked": "2026-12-19T15:06:48+00:00"
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134057749240105996",
@@ -67348,7 +67352,7 @@
       "risk": "Обсяг і ставки не встановлені. Клієнт відхиляє написані AI заявки та прямо запитує про це у формі. Текст подачі має написати Yuriy самостійно. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
       "question": "Які формати й кількість матеріалів входять у перший оплачуваний етап?",
       "history": "Статус верифікації клієнта VERIFIED · витрати $20,500.62 · відгуків 0 · частка найму 38% · контрактів 3.",
-      "activity": "Заявок 5–10, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 10:02:59 за Києвом. Подача доступна, власного відгуку немає.",
+      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:39 за Києвом. Зміна від попереднього спостереження — заявок 5–10 → 10–15.",
       "published": "18.12.2026 23:58",
       "aiRole": "generation",
       "reviewLevel": "detail",
@@ -67364,7 +67368,8 @@
       },
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
-      "sourceReport": "live_20261219T080002Z.md"
+      "sourceReport": "live_20261219T080002Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134043251628216826",
@@ -67385,7 +67390,7 @@
       "risk": "$700 fixed у полі замовлення. Кількість товарів, роликів та правок відсутні. Історії контрактів немає.",
       "question": "Скільки сценаріїв, товарів і фінальних експортів входять у $700?",
       "history": "Даних про верифікацію немає · відгуків 0 · частка найму 0% · контрактів 0.",
-      "activity": "Заявок 10–15, запрошено на інтерв’ю 0, запрошень 1, наймів 0, оферів 0. Перевірено 19.12.2026 10:02:44 за Києвом. Подача доступна, власного відгуку немає.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 0, запрошень 2, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:39 за Києвом. Зміна від попереднього спостереження — запрошень 1 → 2, заявок 10–15 → 15–20.",
       "published": "18.12.2026 23:49",
       "aiRole": "generation",
       "reviewLevel": "detail",
@@ -67401,7 +67406,8 @@
       },
       "checked": "2026-12-19T08:00:02+00:00",
       "firstSeen": "2026-12-19T08:00:02+00:00",
-      "sourceReport": "live_20261219T080002Z.md"
+      "sourceReport": "live_20261219T080002Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134041493969284340",
@@ -67749,7 +67755,7 @@
       "risk": "Хронометраж, діалоги й число героїв не вказані. Наявні відеодемо не підтверджують досвід AI-мінісеріалів. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
       "question": "Скільки сцен і персонажів у першому трейлері та чи є затверджений сценарій?",
       "history": "верифікація VERIFIED · витрати $37,578.30 · 4.94/5 (59 відгуків) · частка найму 37% · контрактів 112",
-      "activity": "Заявок менше 5, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 17:09:12 за Києвом. ACTIVE. Подача доступна. Власної заявки немає.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:25 за Києвом. Зміна від попереднього спостереження — заявок менше 5 → 50+.",
       "published": "19.12.2026 17:02",
       "aiRole": "generation",
       "reviewLevel": "detail",
@@ -67765,7 +67771,8 @@
       },
       "checked": "2026-12-19T15:06:48+00:00",
       "firstSeen": "2026-12-19T15:06:48+00:00",
-      "sourceReport": "live_20261219T150648Z.md"
+      "sourceReport": "live_20261219T150648Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134275902537541764",
@@ -67786,7 +67793,7 @@
       "risk": "У полі ціни $5. Неясно, за який обсяг. Немає опису товару, хронометражу або числа версій; UGC-кейсу немає.",
       "question": "Який продукт і який готовий файл клієнт очікує за $5?",
       "history": "верифікація VERIFIED · витрати $7,341.89 · 5/5 (124 відгуків) · частка найму 95% · контрактів 142",
-      "activity": "Заявок 15–20, запрошено на інтерв’ю 0, запрошень 3, наймів 0, оферів 0. Перевірено 19.12.2026 17:09:40 за Києвом. ACTIVE. Подача доступна. Власної заявки немає.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 2, запрошень 3, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:05:07 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 0 → 2, заявок 15–20 → 20–50.",
       "published": "19.12.2026 15:13",
       "aiRole": "generation",
       "reviewLevel": "detail",
@@ -67802,7 +67809,8 @@
       },
       "checked": "2026-12-19T15:06:48+00:00",
       "firstSeen": "2026-12-19T15:06:48+00:00",
-      "sourceReport": "live_20261219T150648Z.md"
+      "sourceReport": "live_20261219T150648Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134256022747138494",
@@ -67859,7 +67867,7 @@
       "risk": "Окремо оплачують генерацію, але вартість запитаного пробного монтажу не вказано. Визначення коротшого й довшого ролика потребує узгодження. Потрібна згода клієнта на fixed-price за узгоджений етап. Лише пошукова виїмка, повне ТЗ не перевірено.",
       "question": "Де межа між роликами за $5 і $10 та чи оплачується перший монтаж із наданого відео?",
       "history": "верифікація VERIFIED · витрати $1,981.36 · 4.94/5 (8 відгуків) · оголошень 24",
-      "activity": "Заявок 20–50, запрошено на інтерв’ю 9, запрошень 15, наймів 0, оферів 0. Перевірено 19.12.2026 17:07:44 за Києвом.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 10, запрошень 15, наймів 0, оферів 0. Перевірено в пошуку 19.12.2026 21:04:53 за Києвом. Зміна від попереднього спостереження — запрошено на інтерв’ю 9 → 10.",
       "published": "19.12.2026 13:25",
       "aiRole": "partial",
       "reviewLevel": "search",
@@ -67875,7 +67883,8 @@
       },
       "checked": "2026-12-19T15:06:48+00:00",
       "firstSeen": "2026-12-19T15:06:48+00:00",
-      "sourceReport": "live_20261219T150648Z.md"
+      "sourceReport": "live_20261219T150648Z.md",
+      "statusChecked": "2026-12-19T19:03:56+00:00"
     },
     {
       "id": "2134233923639817696",
@@ -68462,9 +68471,376 @@
       "checked": "2026-12-19T15:06:48+00:00",
       "firstSeen": "2026-12-19T15:06:48+00:00",
       "sourceReport": "live_20261219T150648Z.md"
+    },
+    {
+      "id": "2134338907976307859",
+      "url": "https://www.upwork.com/jobs/~022134338907976307859?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Test Shot: One Photoreal AI Shot, a Puppy Bursting Out of Laundry ($200)",
+      "title": "Цуценя вистрибує з білизни — оплачуваний тестовий кадр",
+      "kind": "video",
+      "payment": "fixed",
+      "budget": "$200 fixed за один план 5 с, до трьох раундів зауважень.",
+      "client": "Режисер незалежних AI-фільмів",
+      "country": "США",
+      "about": "Режисер шукає виконавця для одного тестового плану. Чотири рекламні фільми-референси він описує як власні незалежні роботи.",
+      "description": "Від заданого стоп-кадру цуценя вистрибує з купи білизни на ліжку, одяг розлітається, а батьки сміються. Камера нерухома, дія йде в реальному темпі.",
+      "tasks": [
+        "Один п’ятисекундний план, 16:9, 1080p. Зберегти зовнішність цуценяти, обох людей і їхній одяг.",
+        "Перша версія протягом тижня після отримання кадру. До трьох раундів зауважень, AI-інструменти Google виключені."
+      ],
+      "risk": "Витрати на генерацію покриває виконавець. Після трьох раундів клієнт допускає запит на повернення коштів. Потрібен приклад природного руху людини або тварини. Демо з фізикою тварини й тканини разом немає.",
+      "question": "Який момент у поведінці тканини та реакції батьків буде визначальним для приймання?",
+      "history": "Оплату верифіковано, витрачено $7,345.00, рейтинг 4,56 (4 відг.), частка наймів 80%.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:06:21 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 19:23",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "consider",
+      "score": 79,
+      "cost": 11,
+      "originalDescription": {
+        "text": "Before you apply, watch my four films. They're attached to this post: Coke, Disney, LEGO and Mr. Clean. That's the level I need.\n\nI'm a director. I was head of creative at DirecTV, Ralph Lauren, Victoria's Secret and Lands' End. Now I direct AI films. The brands didn't hire me for those four. I made them on my own.\n\nThis is a test. I'm looking for one person who gets motion done really well. I have a lot of work coming up, and if you nail this, you're my first call.\n\nTHE SHOT\nA puppy bursts out of a pile of laundry on a bed. The laundry goes flying in a normal, natural way, but fun. The parents react laughing.\n\nWHAT IT HAS TO BE\n- It has to blow my mind. Gorgeous, extremely cute, and the clothes fly beautifully.\n- Real motion at normal speed. No slow motion.\n- The parents react the way a normal couple would.\n- Everybody stays the same person the whole time: same faces, same clothes, same puppy.\n- It starts on my still, exactly. The camera doesn't move.\n- 5 seconds, 16:9, 1080p.\n\nUse any AI tool except Google's.\n\nHOW TO APPLY\nAnyone, anywhere in the world. Send one link to a photoreal AI shot you made where people or animals move like real life. Add one line on how you made it. If you don't have one, please don't apply.\n\nTERMS\n- I'm hiring one person for this test. $200 fixed, in Upwork escrow the day you're hired.\n- You sign a one-page NDA, then you get the still and the character boards for the puppy, the mom and the dad.\n- First version is due within a week of getting the still. Sooner is great.\n- The $200 is released when I approve the shot. That includes up to 3 rounds of notes.\n- If it still isn't right after 3 rounds, I may ask for a refund through Upwork. You have 7 days to approve or dispute it. If I'm refunded, I never use your shot.\n- You cover your own AI credits. The $200 is the whole price.\n- The still and your shot stay private until I say otherwise.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:06:21.780553+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134313904881663742",
+      "url": "https://www.upwork.com/jobs/~022134313904881663742?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI Fashion-Image Generation",
+      "title": "Fashion editorial — 12 зображень однієї колекції",
+      "kind": "image",
+      "payment": "fixed",
+      "budget": "$48 fixed за серію з 12 зображень (у середньому $4 за кадр).",
+      "client": "Замовник fashion-візуалів з України",
+      "country": "Україна",
+      "about": "Замовнику потрібна єдина редакційна серія з моделями в реальних виробах його колекції.",
+      "description": "Відтворити колір, силует, тканину й деталі речей у 12 фотореалістичних AI-візуалах. Локацію, світло, макіяж, зачіску й пози задають референси.",
+      "tasks": [
+        "Звірити одяг із фото колекції та витримати одне візуальне рішення в усіх 12 кадрах.",
+        "Надати портфоліо, оцінку строку, дату можливого старту й кількість раундів правок."
+      ],
+      "risk": "У полі $48 за 12 візуалів — у середньому $4 за кадр до правок. Немає підтвердженої серії з 12 точних відтворень саме клієнтських SKU. Вкладений WebP не переглядався.",
+      "question": "Скільки різних виробів увійде в серію та які деталі одягу критичні для приймання?",
+      "history": "Оплату верифіковано, витрати невідомі, відгуків немає, частка наймів 0%, 2 опубліковані замовлення, 0 контрактів.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:05:46 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 17:44",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "reserve",
+      "score": 69,
+      "cost": 9,
+      "originalDescription": {
+        "text": "Task: Create 12 photorealistic AI-generated visuals in a fashion editorial photography style.\n\nRequirements:\n- Follow the mood board, visual references, and garment designs from the collection.\n- Maintain visual consistency across the entire series.\n- Ensure realistic models, textures, garment details, and lighting.\n- Accurately reproduce the original garments, including their colors, shapes, fabrics, and design details.\nSource materials:\n- Mood board.\n- Visual references for the location, lighting, color palette, model appearance, makeup, hairstyle, and poses.\n- Garment references from the collection to be worn by the model.\nPlease provide:\n- A portfolio featuring photorealistic AI-generated fashion visuals that demonstrate accurate reproduction of real garments and visual consistency across a series, or links to relevant projects.\n- Estimated turnaround time.\n- Earliest available start date.\n- Number of revision rounds included in the price.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:05:46.882511+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134312343002545918",
+      "url": "https://www.upwork.com/jobs/~022134312343002545918?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI Packaging Photos Re-Generate With Diamention",
+      "title": "Паковання з AI-макета — підготовка до друку",
+      "kind": "image",
+      "payment": "fixed",
+      "budget": "$10 fixed за відтворення макета для друку.",
+      "client": "Замовник друкованого паковання",
+      "country": "Бангладеш",
+      "about": "Замовник має готовий AI-дизайн, логотип, QR-код, зображення товару та надасть точні розміри.",
+      "description": "Відтворити затверджену композицію в реальних розмірах та підготувати її до виробництва з коректною розгорткою, лініями різу й згину, вильотами та CMYK.",
+      "tasks": [
+        "Відтворити типографіку, кольори, графіку й розташування елементів.",
+        "Здати редагований файл Adobe Illustrator та готовий до друку PDF."
+      ],
+      "risk": "Навички препресу не підтверджено портфоліо. Точні розміри та допуски друкарні ще треба отримати. Лише пошукова виїмка, повне ТЗ не перевірено.",
+      "question": "Чи надасть друкарня затверджену розгортку, профіль CMYK і мінімальні поля безпеки?",
+      "history": "Оплату верифіковано, витрачено $20.00, рейтинг 5 (1 відг.).",
+      "activity": "Заявок 5–10, запрошено на інтерв’ю 5, запрошень 5, наймів 0, оферів 0. Перевірено 19.12.2026 21:04:11 за Києвом. Джерело — пошук. Доступність подачі не перевірялася.",
+      "published": "19.12.2026 17:38",
+      "aiRole": "partial",
+      "reviewLevel": "search",
+      "status": "skip",
+      "aiNote": "Клиент уже получил AI-дизайн и заказывает подготовку к реальной печати.",
+      "originalDescription": {
+        "text": "Hello,\n\nI have an AI-generated product packaging design that I need to recreate professionally for actual printing and production.\n\nI already have the complete design reference, brand logo, QR code, product images, and all the necessary elements. I will also provide the exact packaging dimensions.\n\nWhat I need is someone who can recreate my existing design as accurately as possible, maintaining the exact same layout, colors, typography, graphics, and overall appearance.\n\nThe design needs to be properly adjusted to the actual packaging dimensions and converted into a professional, print-ready format with the correct dieline, cut lines, fold lines, bleed, and CMYK color settings.\n\nI need the final output in editable Adobe Illustrator (AI) format and print-ready PDF, so I can directly send the files to my printing factory for production.\n\nI am not looking for a new design concept. I want my existing AI-generated design to be professionally recreated with maximum accuracy.\n\nPlease let me know if you have experience with this type of packaging design recreation and share some examples of your previous packaging projects.\n\nThank you!",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:04:11.440225+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134362402973362308",
+      "url": "https://www.upwork.com/jobs/~022134362402973362308?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Creative Video Producer – Short Commercials, AI Video & Instructional Content – Ongoing Monthly Work",
+      "title": "Пральні біля Тахо — коротка реклама й відео для екранів",
+      "kind": "video",
+      "payment": "hourly",
+      "budget": "Hourly без ставки. Клієнт просить фіксовану ціну проби та місячного пакета.",
+      "client": "Mountain Fresh Laundry",
+      "country": "США",
+      "about": "Мережа з трьох пралень біля Тахо й Тракі хоче щомісячні відео для соцмереж і телевізорів у закладах.",
+      "description": "Орієнтир на місяць — 2–3 рекламні ролики по 6–10 с, завжди до 15 с, і 2–3 сюжети для екранів по 20–40 с. Клієнт дає сценарій, розкадрування, фірмові матеріали й наявне відео.",
+      "tasks": [
+        "Адаптувати рекламу у вертикальний і горизонтальний 1080p з озвученням і музикою.",
+        "Оплачувана проба про сервіс білизни для готелів і орендодавців: 6 і 10 с, кожна у двох орієнтаціях. Для екранів у закладах — окремі сюжети 20–40 с, зрозумілі без звуку."
+      ],
+      "risk": "AI — один із дозволених способів виробництва. Оплату проби й ціну місячного пакета треба погодити. Потрібні якісний звук, права на матеріали та редаговані файли. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price. Лише пошукова виїмка, повне ТЗ не перевірено.",
+      "question": "Для проби які власні кадри пральні доступні та хто затверджує озвучення й права на музику?",
+      "history": "Оплату верифіковано, витрачено $2,376.74.",
+      "activity": "Заявок менше 5, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:04:25 за Києвом. Джерело — пошук. Доступність подачі не перевірялася.",
+      "published": "19.12.2026 20:57",
+      "aiRole": "partial",
+      "reviewLevel": "search",
+      "status": "skip",
+      "aiNote": "Метод открыт: клиент сочетает свои кадры с AI, стоком, анимацией или моушн-графикой.",
+      "originalDescription": {
+        "text": "About Us\n\nMountain Fresh Laundry operates three laundromats and provides residential and commercial laundry services throughout Lake Tahoe and Truckee, California, USA.\n\nWe are seeking a talented, creative video producer for an ongoing monthly production relationship. We want someone who understands advertising, visual storytelling, professional audio production and how to communicate a strong selling point through video.\n\nThis is a long-term, remote freelance opportunity.\n\nTwo Types of Monthly Video Production\n\n1. Short Advertising Commercials\n\nWe want to produce multiple short commercials each month for Facebook, Instagram, YouTube and Google Ads.\n\nIdeally 6–10 seconds long, always under 15 seconds.\n\nProfessional, natural-sounding voiceovers.\n\nHigh-quality background music and audio mixing.\n\nOne or two meaningful scenes that visually demonstrate the selling point.\n\nProfessional branding, captions and contact information.\n\nVertical and landscape 1080p formats.\n\nSeasonal advertising themes targeting different customer groups.\n\nOur target audiences include tourists, local residents, laundromat customers, vacation rental cleaners, property management companies, hotels, motels and small businesses.\n\n2. In-Store Television Videos\n\nWe also want to produce multiple videos each month for televisions inside our three laundromats.\n\nApproximately 20–40 seconds long.\n\nLandscape 1920 × 1080 format.\n\nEducational laundry tips and equipment demonstrations.\n\nInstructions for washing and drying bulky items.\n\nPromotion of our additional laundry services.\n\nFunny and entertaining laundry-related content.\n\nAnimated characters and recurring educational themes.\n\nSeasonal and location-specific messages.\n\nThese videos must communicate effectively without sound using large, readable captions and strong visual storytelling. Professional voiceovers and music should also be included when appropriate.\n\nMonthly Production Volume\n\nWe anticipate initially producing approximately 4–6 original videos per month:\n\n2–3 short advertising commercials.\n\n2–3 in-store television videos.\n\nWe would like to negotiate an ongoing monthly package based on production quality, creativity, reliability and pricing.\n\nWhat We Will Provide\n\nFor each video, we will prepare a detailed production package containing:\n\nTarget customer and marketing objective.\n\nSpecific selling point or educational message.\n\nVoiceover script.\n\nStoryboard and scene descriptions.\n\nExisting footage and suggested clips when available.\n\nCreative direction and visual references.\n\nLogo and branding materials.\n\nTechnical delivery requirements.\n\nQuality standards and publishing plans.\n\nWe have an existing library of videos showing our facilities, laundry equipment, delivery vehicles, employees and professional laundry services.\n\nCreative Production\n\nWe want someone who can combine our existing footage with new AI-generated video, animation, commercially licensed stock footage, motion graphics or other professional production techniques.\n\nWe are open to your creative suggestions and the software you use. The quality of the finished product is more important than the production method.\n\nWe do not want generic slideshows, disconnected footage, robotic narration or poorly timed audio.\n\nVoiceover and music quality are extremely important to us. The narration must sound natural, fit the video duration and work together with the visuals and music.\n\nEvery scene should support the message being communicated.\n\nDeliverables\n\nProfessionally finished MP4 videos.\n\nRequired vertical and landscape versions.\n\nHigh-quality voiceover and music.\n\nReadable captions and consistent branding.\n\nEditable project files and associated assets.\n\nCommercial usage rights for all footage, music, voices and generated content.\n\nNo watermarks.\n\nInitial Paid Trial Project\n\nOur first assignment will be a commercial promoting our professional linen service to vacation rental management companies and hospitality businesses.\n\nThe primary selling point is:\n\nBetter Linens. Fewer Guest Complaints.\n\nWe want to communicate how professionally cleaned and consistently prepared linens can help reduce guest complaints, costly refunds and staff time spent managing laundry quality.\n\nThe trial project will include a 6-second and a 10-second commercial, each delivered in vertical and landscape formats.\n\nA detailed production brief is attached to this job posting.\n\nSuccessful completion of the trial project may lead to an ongoing monthly production relationship.\n\nWhen Applying\n\nPlease provide:\n\nExamples of short commercials you have personally produced, preferably under 15 seconds.\n\nExamples of instructional, educational or animated videos.\n\nExamples demonstrating professional voiceover, music and audio mixing.\n\nYour experience using AI-generated video and animation.\n\nYour fixed-price proposal for our initial paid trial project.\n\nYour proposed monthly package price for 4–6 original videos.\n\nYour typical turnaround time and number of included revisions.\n\nConfirmation that editable project files and commercial usage rights are included.\n\nA brief explanation of how you would visually demonstrate our first commercial's selling point.\n\nWe are looking for a reliable creative professional who takes pride in producing high-quality work and wants to establish a long-term relationship with our company.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:04:25.643218+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134358315904289804",
+      "url": "https://www.upwork.com/jobs/~022134358315904289804?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Create AI video about marketing platform",
+      "title": "Маркетингова платформа — вертикальний AI-ролик до 40 секунд",
+      "kind": "video",
+      "payment": "hourly",
+      "budget": "Hourly, ставку не вказано.",
+      "client": "Замовник реклами маркетингової платформи",
+      "country": "Румунія",
+      "about": "Клієнт хоче привернути увагу потенційних користувачів платформи у стрічці соцмереж.",
+      "description": "Придумати сильний початок і згенерувати фотореалістичну рекламу з кінематографічним виглядом. Фінал — вертикальне Full HD відео до 40 секунд.",
+      "tasks": [
+        "Розробити концепцію та візуальний гачок для перших секунд.",
+        "Здати 9:16, 1080 × 1920, до 40 с у стилі професійної реклами."
+      ],
+      "risk": "У ТЗ немає назви функції, цільової аудиторії, того, що має зробити глядач, і вимог до демонстрації інтерфейсу. Портфоліо не містить перевіреної реклами маркетингової платформи. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Яку одну функцію глядач має зрозуміти та яку дію виконати після перегляду?",
+      "history": "Оплату верифіковано, витрати невідомі, відгуків немає.",
+      "activity": "Заявок менше 5, запрошено на інтерв’ю 1, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:06:07 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 20:51",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "reserve",
+      "score": 59,
+      "cost": 6,
+      "originalDescription": {
+        "text": "Create a short AI promotional video for a marketing platform designed to stand out in social media feeds, capture viewers’ attention, and attract potential customers.\nThe video should feature a compelling creative concept, a strong opening hook, and high-quality, photorealistic visuals.\nTechnical requirements:\nStyle: Ultra-realistic, cinematic, and engaging.\nFormat: Vertical (9:16).\nResolution: Full HD (1080 × 1920).\nDuration: Up to 40 seconds.\nThe final video should feel like a professional commercial and be optimized for social media engagement and customer acquisition.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:06:07.399388+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134336848496145888",
+      "url": "https://www.upwork.com/jobs/~022134336848496145888?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Create an AI video for a new project (must accept an affordable budget)",
+      "title": "Семихвилинний AI-фільм за готовим сценарієм",
+      "kind": "video",
+      "payment": "fixed",
+      "budget": "$75 fixed за сім готових хвилин.",
+      "client": "Замовник семихвилинного відео",
+      "country": "Канада",
+      "about": "Замовник надає сценарій, зразок відео та частину ілюстрацій. У тексті прямо обмежує бюджет усієї роботи.",
+      "description": "Створити AI-відео на сім хвилин, орієнтуючись на зразок і матеріали замовника. Кількість сцен і формат здачі не вказані.",
+      "tasks": [
+        "Ознайомитися зі сценарієм, референсним відео й наданими зображеннями.",
+        "Створити семихвилинний ролик у межах $75 за весь проєкт."
+      ],
+      "risk": "Приблизно $10,71 за готову хвилину до витрат на генерацію й правки. Немає підтвердженого семихвилинного прикладу або погодженого переліку сцен.",
+      "question": "Скільки сцен потрібні, які зображення вже готові та хто робить звук?",
+      "history": "Оплату верифіковано, витрачено $6,527.57, рейтинг 4,96 (41 відг.), частка наймів 100%.",
+      "activity": "Заявок 20–50, запрошено на інтерв’ю 3, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:07:20 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 19:16",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "skip",
+      "score": 51,
+      "cost": 11,
+      "originalDescription": {
+        "text": "Hi, \nI am looking for someone who has time and willing to make some money. I want to make a 7 minutes AI video. I have a sample video to follow, I have the script, I will provide some sample images to help in the project. I will be available to assist with the developpment. \nThe budget is 75$ I know It's low but do not apply if you think the money is not enough. This project is for someone who is available, has the tools and the knowledge and willing to make some small money. Please contact me only if you are ok with the conditions and willing to do the work for the budget. \n\nThank you",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:07:20.253737+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134318951263185028",
+      "url": "https://www.upwork.com/jobs/~022134318951263185028?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "AI Filmmaker (Higgsfield Cinema Studio) for a Short Drama Series, Episode 1 (2–3 min)",
+      "title": "Хорватська камерна драма в Higgsfield — пілот серії",
+      "kind": "video",
+      "payment": "hourly",
+      "budget": "Hourly без ставки. Оплачувана проба 20–30 с, ціну не вказано.",
+      "client": "Продюсер серії з Хорватії",
+      "country": "Хорватія",
+      "about": "Команда розповідає реальну історію несправедливості через розмови трьох літніх жінок. Перший епізод задає вигляд подальшої серії.",
+      "description": "Епізод на 2–3 хв із трьома постійними героїнями та священником. Хорватські репліки й lip sync, помітний реквізит, звук, англійські субтитри та вертикальні скорочення. Початок з оплачуваної сцени 20–30 с.",
+      "tasks": [
+        "У пробній сцені показати заміну календаря на розп’яття і реакцію подруг на світлий слід на стіні.",
+        "Підготувати хорватську версію, версію з англійськими субтитрами та 9:16; основна версія 16:9, щонайменше 1080p."
+      ],
+      "risk": "Сума проби й дедлайн епізоду залишилися шаблонними полями. Потрібні 2–3 посилання на роботи в Higgsfield; серед двох власних демо немає діалогу з хорватським lip sync або триголосої драми. Загальний бюджет не підтверджено, потрібна згода клієнта на fixed-price.",
+      "question": "Чи надасте фінальну фонограму й покадровий план для погодження ціни пробної сцени?",
+      "history": "Оплату верифіковано, витрачено $4,474.51, рейтинг 4,98 (10 відг.), частка наймів 55%.",
+      "activity": "Заявок 15–20, запрошено на інтерв’ю 4, запрошень 6, наймів 0, оферів 0. Перевірено 19.12.2026 21:06:36 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 18:04",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "reserve",
+      "score": 65,
+      "cost": 14,
+      "originalDescription": {
+        "text": "About the project\nWe are producing a series of short AI films (2–3 minutes each) based on a real, well-documented case of injustice in Croatia. The whole series unfolds in the conversations of three elderly women in a small Croatian town and in their phone calls with their grandchildren. Episode 1 is the master episode. It sets the visual and dramaturgical standard for the rest of the series, and we are looking for someone who can carry it into later episodes.\nThe film is a quiet, character-driven tragicomedy. The story is told through objects, glances and small gestures, not through action or effects.\nEpisode 1 in short\nSunday Mass. Three grandmothers leave church, read a news article on a phone, meet the parish priest and go home for coffee. At home, one of them quickly takes a bank calendar off the wall and hangs a crucifix in its place. Her friends notice the faded outline of the missing calendar on the wall. The episode ends at the coffee table, where one woman reaches for her glasses and the other for a bank-branded pen. Who gets there first?\nScope\n\n* 3 consistent main characters (elderly women, ~75–85, rural Croatian/Herzegovinian look), plus a parish priest\n* Locations: church interior during Mass, church exterior, village street, a modest traditional home (living room/kitchen)\n* Key props that must read clearly on screen: branded wall calendar, crucifix, the outline of the calendar on the wall, a branded pen, reading glasses, a smartphone showing a real article (we supply screenshots for an insert shot)\n* Dialogue in Croatian. We will supply studio-recorded voice tracks, and you lip-sync the characters to our audio ( in the case that AI voice is not good enough.)\n* Final edit with sound design, plus an English-subtitled version\n* Deliverables: Croatian version, English-subtitled version and 9:16 cut-downs for social media. Specifications: 1080p minimum, 16:9 and 9:16.\n\nRequirements\n\n* Proven work in Higgsfield (Cinema Studio preferred). Please include links to films made in Higgsfield.\n* Strong character consistency across shots, especially with elderly faces and subtle expressions\n* Experience with lip sync to supplied audio\n* A sense for restrained, realistic European drama. Not ads and not action.\n* Editing skills (Premiere, DaVinci or similar)\n\nNice to have\n\n* Experience with short series or recurring characters\n* Familiarity with Balkan or Mediterranean village settings\n\nProcess\nWe start with a paid trial: one scene (the calendar and crucifix scene, about 20–30 seconds). If it works, we continue with the full episode, followed by further episodes.\nBudget: [upisati] · Timeline: Episode 1 to be finished by [upisati]\nTo apply\nSend:\n\n1. 2–3 links to your Higgsfield work, ideally with realistic characters and dialogue\n2. Your approach to keeping three elderly characters consistent across shots\n3. Your estimated price and turnaround for the trial scene and for the full episode\n4. Start your application with the word \"Hrvatska\" so we know you have read the post",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:06:36.940767+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134248410986447915",
+      "url": "https://www.upwork.com/jobs/~022134248410986447915?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "Creative VA for E-commerce | Product Research & AI Reels (Long-Term)",
+      "title": "AI Reels для e-commerce — $20 за перший оплачуваний тест",
+      "kind": "video",
+      "payment": "fixed",
+      "budget": "$20 fixed за перший тест. Тижневі суми й бонус окремо.",
+      "client": "Британський замовник товарних Reels",
+      "country": "Велика Британія",
+      "about": "Замовник тестує товарні ідеї в соцмережах і навчає виконавця працювати за своєю методикою. Після першого тесту передбачено окремий двотижневий оплачуваний етап.",
+      "description": "Відтворити короткий AI-ролик за референсом. Після навчання досліджувати товари, створювати й публікувати по два ролики для кожного з трьох товарів щодня. Клієнт надає інструменти й кредити.",
+      "tasks": [
+        "Оплачуваний тест за матеріалами клієнта. Надалі — 6 роликів по 6–15 с на день.",
+        "Варіювати гачок, титр або показ товару. Для відгуку вказати дві тижневі суми й доступні години у GMT+1."
+      ],
+      "risk": "Є 50+ заявок та один найм. Потрібні вихідні. Тижневу ставку та критерії бонусу ще не погоджено. Доступність Yuriy за днями й годинами невідома.",
+      "question": "Який ліміт роликів і публікацій у кожен тиждень проби та який перетин у GMT+1 обов’язковий?",
+      "history": "Оплату верифіковано, витрачено $39,622.09, рейтинг 4,97 (66 відг.), частка наймів 70%.",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 1, запрошень 0, наймів 1, оферів 1. Перевірено 19.12.2026 21:07:05 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 13:24",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "reserve",
+      "score": 67,
+      "cost": 10,
+      "originalDescription": {
+        "text": "I’m looking for a creative virtual assistant who enjoys watching Facebook and Instagram Reels and wants to learn how to make product videos that can go viral.\n\nThis is a long-term role with fixed weekly pay plus performance bonuses. The $20 budget covers one paid test. You’ll recreate a short AI video using a reference and materials I provide. If the paid test is successful, there will be a separate two-week paid trial where you'll learn and get paid, and you'll have access to all the AI tools that we'll cover for you. If the trial goes well, you can unlock the long-term opportunity. \n\nWhat you’ll do\n\nYou’ll research trending products (a few mins per week once trained), create short videos with AI and publish them for the right audiences. You’ll see which ideas make people stop scrolling, ask where to buy and place an order.\n\nOnce trained, you’ll work on three products at a time and make two videos per product each day. That’s six videos a day, each 6–15 seconds long. (Making videos is 1-2h of work long term)\n\nYou’ll usually work on the same products for several days. When something works, you’ll build on it by changing the opening scene, caption or demonstration. You’ll look for a new product when it’s time to replace one that isn’t performing.\n\nTraining and schedule\n\nBasic VA skills are enough to get started. I’ll provide a step-by-step course, personal feedback and all the AI tools and credits you’ll need. I care more about how quickly you learn and apply feedback than how much experience you have. If you ever get stuck, I’d like you to ask for help early to save time for both of us.\n\nPlan for about 2–3 hours a day once trained, including research, editing and publishing. Weekend work is required during the trial and afterward. I prefer time zones close to GMT+1, but I’m open to anyone who can reliably overlap.\n\nPay and next steps\n\nSelected applicants will start a two-week paid trial with a lighter workload in the first few days. I’ll pay you at the end of each week. In the ongoing role, you can earn a bonus each week your videos meet the performance targets. We’ll agree on both weekly rates and go over the bonus criteria before you take the test.\n\nPlease answer both questions when applying.\n\n1. What weekly base pay would you expect during the trial and at full workload? Please give both amounts in USD, excluding bonuses.\n2. What hours can you reliably work on weekdays and weekends? Please give your times in GMT+1.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:07:05.760141+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134323647669208107",
+      "url": "https://www.upwork.com/jobs/~022134323647669208107?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "You will get AI UGC ads & AI influencer reels for TikTok, Instagram & Meta ad campaigns",
+      "title": "AI-UGC та інфлюенсерські Reels для трьох платформ",
+      "kind": "video",
+      "payment": "fixed",
+      "budget": "$5 fixed у полі оголошення, одиницю оплати не зазначено.",
+      "client": "Замовник реклами для TikTok, Instagram і Meta",
+      "country": "Пакистан",
+      "about": "Замовнику потрібен регулярний випуск рекламних креативів та оновлення за результатами кампаній.",
+      "description": "Генерувати UGC-рекламу та ролики в стилі інфлюенсерів; адаптувати готові креативи під платформи.",
+      "tasks": [
+        "Розробляти й випускати AI-креативи для TikTok, Instagram та Meta.",
+        "Оновлювати матеріал для кампаній. Кількість роликів, довжину й продукт не визначено."
+      ],
+      "risk": "У полі всього $5 fixed. За що саме платять і скільки оновлень входять у суму, невідомо. Підтвердженого прикладу розмовної AI-UGC-реклами немає.",
+      "question": "Що саме входить у $5: перший ролик, варіант початку чи інший етап?",
+      "history": "Оплату верифіковано, витрачено $20.00, рейтинг 5 (2 відг.), частка наймів 30%.",
+      "activity": "Заявок менше 5, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:06:51 за Києвом. Подача доступна, власного відгуку немає.",
+      "published": "19.12.2026 18:23",
+      "aiRole": "generation",
+      "reviewLevel": "get",
+      "status": "skip",
+      "score": 49,
+      "cost": 8,
+      "originalDescription": {
+        "text": "We need a freelancer to create AI-generated user-generated content (UGC) ads and influencer-style reels for TikTok, Instagram, and Meta ad campaigns. The work includes developing engaging ad creatives, optimizing content for each platform, and supporting campaign performance through creative updates. This is a part-time role for someone who can produce high-quality, platform-ready content consistently and help improve ad performance over time.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:06:51.377612+00:00",
+        "source": "Upwork · get",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
+    },
+    {
+      "id": "2134053697457801662",
+      "url": "https://www.upwork.com/jobs/~022134053697457801662?utm_campaign=LLM_chatgpt_MCP_jobpost&utm_content=jobpost&utm_medium=LLM&utm_source=chatgpt",
+      "original": "n8n AI Automation Developer – Automated UGC Video Generation & Social Media Publishing",
+      "title": "n8n — автоматизація UGC-відео з погодженням у Google Sheets",
+      "kind": "strategy",
+      "payment": "fixed",
+      "budget": "$1 300 fixed за систему. Сторонні сервіси й хостинг оплачуються окремо.",
+      "client": "Команда Digital Interview AI",
+      "country": "США",
+      "about": "Команда AI-сервісу шукає розробника системи пакетної підготовки й публікації маркетингових відео для подальшого використання різними брендами.",
+      "description": "Побудувати n8n-процес із Google Sheets/Drive, OpenAI, WaveSpeed/Kling, FFmpeg і Blotato. Підтримати три режими монтажу, затвердження перед публікацією, ліміти витрат і захист від повторів.",
+      "tasks": [
+        "Випробувати партію щонайменше з 10 роликів та три соцплатформи, передати експорт n8n і документацію.",
+        "Окремо оцінити компоненти й залежності; ціль клієнта — 5–7 робочих днів, API, підписки та хостинг сплачуються окремо."
+      ],
+      "risk": "Основна робота — інтеграція й підтримка процесу. Досвід із WaveSpeed та Blotato потребує окремого підтвердження. Не можна оцінювати обсяг лише за ціною генерації. Лише пошукова виїмка, повне ТЗ не перевірено.",
+      "question": "Які тестові облікові записи, квоти й матеріали клієнт надає до початку 5–7-денного строку?",
+      "history": "Оплату верифіковано, витрачено $133,832.24, рейтинг 4,99 (26 відг.).",
+      "activity": "Заявок 50+, запрошено на інтерв’ю 0, запрошень 0, наймів 0, оферів 0. Перевірено 19.12.2026 21:05:07 за Києвом. Джерело — пошук. Доступність подачі не перевірялася.",
+      "published": "19.12.2026 00:31",
+      "aiRole": "partial",
+      "reviewLevel": "search",
+      "status": "skip",
+      "aiNote": "Клиент покупает систему пакетного производства и публикации, а не отдельные рекламные ролики.",
+      "originalDescription": {
+        "text": "### Project Overview\n\nWe are looking for an experienced AI automation developer or small development team to build an automated AI-generated UGC video production and social media publishing system for our AI SaaS platform, Digital Interview AI.\n\nThe objective is to create a reusable, Google Sheets-driven automation system capable of generating, editing and publishing hundreds of short-form marketing videos per month, eventually scaling toward 1,000 original videos monthly.\n\nWe are leveraging existing AI models, APIs and automation platforms. We are NOT looking to develop a proprietary video generation platform, custom frontend or video editing application.\n\nWe have already completed initial AI video generation testing, identified the technology stack and prepared detailed technical requirements.\n\n### Required Technology Stack\n\n- n8n – Workflow orchestration and automation.\n- OpenAI API – Creative prompts, scripts, dialogue, text overlays and social media captions.\n- WaveSpeed AI API – AI video generation using Kling 3.0 initially.\n- FFmpeg / WaveSpeed Video Merger – Automated video editing and assembly.\n- Google Sheets – Batch production input, configuration, approval and tracking.\n- Google Drive – Media asset storage.\n- Blotato API – Automated social media publishing and scheduling.\n\n### Scope of Work\n\n**1. Google Sheets-Driven Batch Production**\n\nBuild an automated workflow that retrieves video production instructions from Google Sheets. Each row represents one original video, including creative prompts, video duration, text overlays, product demonstration assets, background music and publishing instructions.\n\nThe system should support batch input of 10, 50 or 100 videos and process them according to configurable production and spending limits.\n\n**2. OpenAI API Integration**\n\nSupport two creative input modes:\n\n- Manual Mode: Use complete creative instructions supplied in Google Sheets.\n- AI-Assisted Mode: Use OpenAI to generate missing video prompts, dialogue, text overlays, social media captions and hashtags based on supplied creative concepts and brand guidelines.\n\n**3. WaveSpeed AI Integration**\n\nIntegrate Kling 3.0 through WaveSpeed's API, including asynchronous generation request monitoring, completed video retrieval and generation cost tracking.\n\nAI model evaluation and creative strategy will be managed by the client.\n\n**4. Automated Video Editing**\n\nSupport three reusable video rendering modes:\n\n- Standalone: Full-screen AI-generated video with optional dialogue, text overlays and music.\n- Overlay: AI-generated video combined with actual product demonstration footage displayed above the creator or in another configurable position.\n- Sequential: AI-generated opening hook followed by existing product demonstration footage.\n\nThe system must support configurable text timing and positioning, video stitching, video overlays, trimming, resizing, audio mixing and vertical MP4 export.\n\nDifferent UGC creative styles will be controlled through AI prompts, not separate development workflows.\n\n**5. Google Drive and Human Approval**\n\nAutomatically retrieve reusable media assets from Google Drive, store completed videos and update Google Sheets with video links and production status.\n\nA simple Google Sheets approval status should determine whether a completed video is eligible for publishing.\n\n**6. Blotato API Integration**\n\nAutomatically publish or schedule approved videos across:\n\n- TikTok.\n- Instagram Reels.\n- YouTube Shorts.\n\nLeverage Blotato's existing API and n8n integration rather than developing individual social media platform integrations.\n\nTrack publishing status, post URLs where available and publishing failures.\n\n**7. Basic Operational Controls**\n\n- Configurable daily and monthly spending limits.\n- Generation cost tracking.\n- Controlled retries and error handling.\n- Duplicate generation and publishing prevention.\n- Secure API credential management.\n- Ability to restart failed jobs without unnecessary regeneration.\n\n### Reusable Architecture\n\nThe solution must be modular, configurable and brand-independent so that it can be deployed for additional businesses in the future.\n\nBrand information, prompts, media assets, model settings, social media accounts and production budgets should not be hardcoded.\n\nWe do not require a multi-tenant SaaS platform at this stage.\n\n### Deliverables\n\n- Fully functional n8n automation workflows.\n- OpenAI, WaveSpeed, Google Sheets, Google Drive and Blotato integrations.\n- Three reusable video rendering modes.\n- Standardized Google Sheets production and configuration templates.\n- Organized Google Drive media library.\n- Successful batch testing of at least 10 original videos.\n- Demonstration of automated approval and publishing across all three social platforms.\n- Complete n8n workflow JSON exports and custom scripts.\n- Technical documentation and operational walkthrough.\n- Ownership of custom project deliverables, subject to applicable third-party licensing terms.\n\n### Required Experience\n\n- Advanced experience with n8n automation.\n- REST API integrations, webhooks and asynchronous job processing.\n- OpenAI API and structured JSON outputs.\n- FFmpeg and automated video processing.\n- AI video generation APIs such as WaveSpeed, Kling, Runway or similar.\n- Google Sheets and Google Drive API integrations.\n- Automated social media publishing.\n- Error handling, workflow recovery and cost management.\n\nDirect experience with WaveSpeed AI and Blotato is highly preferred.\n\n### Project Budget and Timeline\n\n- Fixed-price project: $1,300.\n- Target delivery: 5–7 business days.\n- Third-party API consumption, subscriptions and hosting costs will be covered separately.\n\nPlease provide an itemized estimate and identify any technical dependencies that could affect the budget or timeline.\n\nWe are looking for a practical, experienced automation developer who can leverage existing tools and integrations without overengineering the solution.\n\nSuccessful delivery may lead to ongoing support, additional automation projects and future deployments of this solution for other businesses.\n\n### How to Apply\n\nPlease include:\n\n1. Examples of relevant n8n automation projects you have completed.\n2. Examples of automated AI video generation or video editing workflows.\n3. Your experience with FFmpeg, WaveSpeed AI and Blotato.\n4. Your proposed technical approach.\n5. Estimated development hours by component.\n6. Your fixed-price proposal and earliest available start date.\n\nPlease begin your application with the words **AI UGC ENGINE** so we know you have reviewed the project requirements.",
+        "quality": "full",
+        "retrievedAt": "2026-12-19T19:05:07.608895+00:00",
+        "source": "Upwork · search",
+        "language": "en"
+      },
+      "checked": "2026-12-19T19:03:56+00:00",
+      "firstSeen": "2026-12-19T19:03:56+00:00",
+      "sourceReport": "live_20261219T190356Z.md"
     }
   ],
-  "updated": "2026-12-19T15:06:48+00:00",
+  "updated": "2026-12-19T19:03:56+00:00",
   "incomplete": 0,
   "retention": "persistent",
   "restored": {
