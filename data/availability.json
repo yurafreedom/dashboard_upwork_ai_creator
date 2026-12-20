@@ -15827,14 +15827,16 @@
       "cost": 20,
       "balance": 23,
       "slots": 1,
-      "hires": 1,
+      "hires": 2,
       "interviews": 3,
       "invites": 0,
       "offers": 0,
-      "activityCheckedAt": "2026-12-18T08:02:06.743879+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:02.750919+00:00",
       "proposals": "20 to 50",
-      "proposalsCheckedAt": "2026-12-18T07:59:08.220933+00:00",
-      "location": "USA"
+      "proposalsCheckedAt": "2026-12-20T14:03:02.750919+00:00",
+      "location": "USA",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:02.750919+00:00"
     },
     "2133668336688040917": {
       "at": "2026-12-18T08:02:35.272915+00:00",
@@ -16701,15 +16703,17 @@
       "interviews": 0,
       "hires": 0,
       "offers": 0,
-      "proposals": "15 to 20",
-      "proposalsCheckedAt": "2026-12-19T19:04:11.440225+00:00",
-      "activityCheckedAt": "2026-12-19T19:05:46.882511+00:00",
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-20T14:03:02.750919+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:02.750919+00:00",
       "at": "2026-12-19T19:05:46.882511+00:00",
       "state": "ACTIVE",
       "canApply": true,
       "applied": false,
       "balance": 23,
-      "cost": 9
+      "cost": 9,
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:02.750919+00:00"
     },
     "2134312343002545918": {
       "invites": 5,
@@ -16764,30 +16768,34 @@
       "interviews": 4,
       "hires": 0,
       "offers": 0,
-      "proposals": "15 to 20",
-      "proposalsCheckedAt": "2026-12-19T19:04:39.633032+00:00",
-      "activityCheckedAt": "2026-12-19T19:06:36.940767+00:00",
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:58.866746+00:00",
       "at": "2026-12-19T19:06:36.940767+00:00",
       "state": "ACTIVE",
       "canApply": true,
       "applied": false,
       "balance": 23,
-      "cost": 14
+      "cost": 14,
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
     },
     "2134248410986447915": {
       "invites": 0,
-      "interviews": 1,
-      "hires": 1,
-      "offers": 1,
+      "interviews": 2,
+      "hires": 2,
+      "offers": 0,
       "proposals": "50+",
-      "proposalsCheckedAt": "2026-12-19T19:04:39.633032+00:00",
-      "activityCheckedAt": "2026-12-19T19:07:05.760141+00:00",
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:58.866746+00:00",
       "at": "2026-12-19T19:07:05.760141+00:00",
       "state": "ACTIVE",
       "canApply": true,
       "applied": false,
       "balance": 23,
-      "cost": 10
+      "cost": 10,
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
     },
     "2134323647669208107": {
       "invites": 0,
@@ -16823,13 +16831,15 @@
       "activityCheckedAt": "2026-12-19T19:05:07.608895+00:00"
     },
     "2134547013926117585": {
-      "activityCheckedAt": "2026-12-20T08:08:21.055688+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:02.750919+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:21.055688+00:00",
-      "proposals": "Fewer than 5"
+      "proposalsCheckedAt": "2026-12-20T14:03:02.750919+00:00",
+      "proposals": "5 to 10",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:02.750919+00:00"
     },
     "2134541552251962411": {
       "at": "2026-12-20T08:10:32.790551+00:00",
@@ -16839,13 +16849,13 @@
       "cost": 9,
       "balance": 23,
       "slots": 1,
-      "activityCheckedAt": "2026-12-20T08:10:32.790551+00:00",
+      "activityCheckedAt": "2026-12-20T14:04:13.146385+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:48.904093+00:00",
-      "proposals": "10 to 15"
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "proposals": "20 to 50"
     },
     "2134540539415581145": {
       "at": "2026-12-20T08:10:46.794258+00:00",
@@ -16855,13 +16865,13 @@
       "cost": 8,
       "balance": 23,
       "slots": 1,
-      "activityCheckedAt": "2026-12-20T08:10:46.794258+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:44.759499+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:48.904093+00:00",
-      "proposals": "Fewer than 5"
+      "proposalsCheckedAt": "2026-12-20T14:03:44.759499+00:00",
+      "proposals": "10 to 15"
     },
     "2134535387508189316": {
       "at": "2026-12-20T08:10:18.743752+00:00",
@@ -16905,13 +16915,15 @@
       "proposals": "5 to 10"
     },
     "2134521382064433284": {
-      "activityCheckedAt": "2026-12-20T08:08:48.904093+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:58.866746+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:48.904093+00:00",
-      "proposals": "Fewer than 5"
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "proposals": "5 to 10",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
     },
     "2134521345697468889": {
       "at": "2026-12-20T08:11:00.934114+00:00",
@@ -16921,22 +16933,24 @@
       "cost": 22,
       "balance": 23,
       "slots": 1,
-      "activityCheckedAt": "2026-12-20T08:11:00.934114+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:30.767736+00:00",
       "interviews": 0,
       "invites": 0,
-      "hires": 0,
+      "hires": 1,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:09:02.784645+00:00",
-      "proposals": "20 to 50"
+      "proposalsCheckedAt": "2026-12-20T14:03:30.767736+00:00",
+      "proposals": "20 to 50",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:30.767736+00:00"
     },
     "2134518895640192520": {
-      "activityCheckedAt": "2026-12-20T08:08:48.904093+00:00",
-      "interviews": 2,
+      "activityCheckedAt": "2026-12-20T14:03:16.738839+00:00",
+      "interviews": 4,
       "invites": 19,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:48.904093+00:00",
-      "proposals": "Fewer than 5"
+      "proposalsCheckedAt": "2026-12-20T14:03:16.738839+00:00",
+      "proposals": "5 to 10"
     },
     "2134510786211872510": {
       "at": "2026-12-20T08:11:14.987582+00:00",
@@ -16946,13 +16960,15 @@
       "cost": 12,
       "balance": 23,
       "slots": 1,
-      "activityCheckedAt": "2026-12-20T08:11:14.987582+00:00",
+      "activityCheckedAt": "2026-12-20T14:04:13.146385+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:09:30.433234+00:00",
-      "proposals": "10 to 15"
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "proposals": "20 to 50",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:04:13.146385+00:00"
     },
     "2134478623840009982": {
       "at": "2026-12-20T08:11:29.348937+00:00",
@@ -16988,13 +17004,15 @@
       "proposals": "5 to 10"
     },
     "2134450935545276548": {
-      "activityCheckedAt": "2026-12-20T08:08:35.058764+00:00",
+      "activityCheckedAt": "2026-12-20T14:03:16.738839+00:00",
       "interviews": 0,
       "invites": 0,
       "hires": 0,
       "offers": 0,
-      "proposalsCheckedAt": "2026-12-20T08:08:35.058764+00:00",
-      "proposals": "15 to 20"
+      "proposalsCheckedAt": "2026-12-20T14:03:16.738839+00:00",
+      "proposals": "20 to 50",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:16.738839+00:00"
     },
     "2134402352359164940": {
       "at": "2026-12-20T08:11:43.236973+00:00",
@@ -17038,6 +17056,176 @@
       "offers": 0,
       "proposalsCheckedAt": "2026-12-20T08:08:35.058764+00:00",
       "proposals": "20 to 50"
+    },
+    "2134611337263729676": {
+      "at": "2026-12-20T14:05:57.387053+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 10,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 1,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "15 to 20",
+      "proposalsCheckedAt": "2026-12-20T14:03:44.759499+00:00",
+      "activityCheckedAt": "2026-12-20T14:05:57.387053+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:44.759499+00:00"
+    },
+    "2134605665638623364": {
+      "at": "2026-12-20T14:06:11.782083+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 16,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "10 to 15",
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "activityCheckedAt": "2026-12-20T14:06:11.782083+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:04:13.146385+00:00"
+    },
+    "2134593187286427780": {
+      "at": "2026-12-20T14:06:54.713560+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 10,
+      "balance": 23,
+      "slots": 1,
+      "preferredLocations": {
+        "countries": [
+          "India"
+        ],
+        "location_required": false
+      },
+      "interviews": 3,
+      "hires": 0,
+      "invites": 6,
+      "offers": 0,
+      "proposals": "5 to 10",
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "activityCheckedAt": "2026-12-20T14:06:54.713560+00:00"
+    },
+    "2134591856207454417": {
+      "at": "2026-12-20T14:04:50.725026+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 10,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "15 to 20",
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "activityCheckedAt": "2026-12-20T14:04:50.725026+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:04:13.146385+00:00"
+    },
+    "2134586154692716676": {
+      "at": "2026-12-20T14:05:13.860906+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 19,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "activityCheckedAt": "2026-12-20T14:05:13.860906+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
+    },
+    "2134555299143876350": {
+      "at": "2026-12-20T14:06:40.248671+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 11,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 3,
+      "hires": 0,
+      "invites": 3,
+      "offers": 0,
+      "proposals": "Fewer than 5",
+      "proposalsCheckedAt": "2026-12-20T14:04:13.146385+00:00",
+      "activityCheckedAt": "2026-12-20T14:06:40.248671+00:00"
+    },
+    "2134563481432934846": {
+      "at": "2026-12-20T14:06:26.101381+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 8,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "5 to 10",
+      "proposalsCheckedAt": "2026-12-20T14:03:44.759499+00:00",
+      "activityCheckedAt": "2026-12-20T14:06:26.101381+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:44.759499+00:00"
+    },
+    "2134505391543831564": {
+      "at": "2026-12-20T14:05:28.209415+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 10,
+      "balance": 23,
+      "slots": 1,
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "5 to 10",
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "activityCheckedAt": "2026-12-20T14:05:28.209415+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
+    },
+    "2134425929305685758": {
+      "at": "2026-12-20T14:05:42.547611+00:00",
+      "state": "ACTIVE",
+      "applied": false,
+      "canApply": true,
+      "cost": 22,
+      "balance": 23,
+      "slots": 1,
+      "preferredLocations": {
+        "countries": [
+          "United States"
+        ],
+        "location_required": false
+      },
+      "interviews": 0,
+      "hires": 0,
+      "invites": 0,
+      "offers": 0,
+      "proposals": "20 to 50",
+      "proposalsCheckedAt": "2026-12-20T14:03:58.866746+00:00",
+      "activityCheckedAt": "2026-12-20T14:05:42.547611+00:00",
+      "verifiedPayment": true,
+      "verifiedPaymentCheckedAt": "2026-12-20T14:03:58.866746+00:00"
     }
   },
   "latestManualPublicationWindowCheck": {
